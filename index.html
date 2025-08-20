@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Meta para configurar el viewport y que sea responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Cargar Fuentes-->
+    <link rel="stylesheet" href="./assets/fonts/fontawesome-free-6.1.2-web/css/all.min.css">
+    <link rel="stylesheet" href="./assets/fonts/helvetica-neue-5/helvetica.css">
+    <link rel="stylesheet" href="./assets/fonts/Libre_Baskerville/baskerville.css">
+    <!--Cargar Estilos-->
+    <link rel="stylesheet" href="./assets/css/reset.css">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+    <!--<link rel="stylesheet" href="./assets/css/dark.css">-->
+    <!--Cargar JS-->
+    <script src="./assets/js/menu-mobile.js"></script>
+    <script src="./assets/js/countdown.js"></script>
+    <script src="./assets/js/navbar-fixed.js"></script>
+    <script src="./assets/js/home-img-scroll.js"></script>
+    <script src="./assets/js/letter-scroll.js"></script>
+    <script src="./assets/js/detail-scroll.j"></script>
+    <script src="./assets/js/faqs.js"></script>
+    <!-- Título único y descriptivo -->
+    <title>Agencia de Desarrollo Web | Erik Vigil</title>
+
+    <!-- Meta descripción para motores de búsqueda -->
+    <meta name="description" content="Soluciones profesionales para Diseño y Desarrollo Web por Erik Vigil">
+    <!-- Palabras clave (menos usadas hoy, pero pueden ayudar) -->
+    <meta name="keywords" content="Diseño, Vigil, Desarrollo">
+
+    <!-- Autor -->
+    <meta name="author" content="Erik Vigil López">
+
+    <!-- Enlace al favicon -->
+    <link rel="icon" href="./assets/img/MEDICALL/MEDICALL_white -logo.png" type="image/x-icon">
+
+    <!-- Etiquetas sociales para mejorar la apariencia al compartir en redes -->
+    <meta property="og:title" content="Develop Erik Vigil">
+    <meta property="og:description" content="Realizamos diseños profesionales, potentes y precisos">
+    <meta property="og:image" content="https://evokode-studio.github.io/Develop/assets/img/logo1.png">
+    <meta property="og:url" content="https://evokode-studio.github.io/Develop/">
+    <meta property="og:type" content="website">
+
+    <!--Twitter Cards-->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Develop Erik Vigil">
+    <meta name="twitter:description" content="Realizamos diseños profesionales, potentes y precisos">
+    <meta name="twitter:image" content="https://evokode-studio.github.io/Develop/assets/img/logo1.png">
+
+
+</head>
+
+<body>
+    <!--MENU NAVEGACION RESPONSIVE -->
+    <div class="menu-mobile">
+        <div class="menu-mobile__header">
+            <div class="menu-mobile__container-logo">
+                <a class="menu-mobile__link-logo" href="#">
+                    <img src="./assets/img/AJ/LogoAJ.png" alt="logodelsitio" class="menu-mobile__logo-light">
+                </a>
+                <button class="menu-mobile__close">
+                    <i class="menu-mobile__icon fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+
+        </div>
+        <div class="menu-mobile__body">
+            <nav class="menu-mobile__nav">
+                <ul class="menu-mobile__list">
+                    <li class="menu-mobile__item">
+                        <a href="#home" class="menu-mobile__title">Inicio</a>
+                    </li>
+                    <li class="menu-mobile__item">
+                        <a href="#story" class="menu-mobile__title">Nuestra Historia</a>
+                    </li>
+                    <li class="menu-mobile__item">
+                        <a href="#services" class="menu-mobile__title">
+                            Detalles
+                            <i class="fa-solid fa-chevron-down menu-mobile__icon"></i>
+                        </a>
+                        <ul class="menu-mobile__submenu">
+                            <li class="submenu-mobile__item">
+                                <a href="#" class="submenu-mobile__title">Cardiologia</a>
+                            </li>
+                            <li class="submenu-mobile__item">
+                                <a href="#" class="submenu-mobile__title">Neurologia</a>
+                            </li>
+                            <li class="submenu-mobile__item">
+                                <a href="#" class="submenu-mobile__title">Pediatria</a>
+                            </li>
+
+
+                        </ul>
+                    </li>
+                    <li class="menu-mobile__item">
+                        <a href="#faqs" class="menu-mobile__title">Información útil</a>
+                    </li>
+                </ul>
+            </nav>
+            </nav>
+        </div>
+        <div class="menu-mobile__bottom">
+            <div class="menu-mobile__div">
+                <a href="#" class="menu-mobile-icon"><i class="fa-brands fa-whatsapp menu-mobile-i"></i></a>
+                <a href="#" class="menu-mobile-icon"><i class="fa-brands fa-facebook menu-mobile-i"></i></a>
+                <a href="#" class="menu-mobile-icon"><i class="fa-brands fa-instagram menu-mobile-i"></i></a>
+            </div>
+            <div class="menu-mobile__item-contact">
+                <a href="#contact" class="menu-mobile__title-contact">Contacto</a>
+            </div>
+        </div>
+    </div>
+    <!--ENVELOPE-->
+    <!-- Sombra central difusa -->
+    <div class="sobre-shadow"></div>
+
+    <!-- Triángulos tipo sobre -->
+    <div class="sobre-fixed">
+        <div class="triangulo izquierda"></div>
+        <div class="triangulo derecha"></div>
+        <p class="sobre-fixed-text">Arianeth & Javier</p>
+        <p class="sobre-fixed-text-date">15.11.25</p>
+        <img class="sobre-fixed-img" src="./assets/img/AJ/LogoAJ.png" alt="logoAJ">
+    </div>
+    <!--LAYOUT PRINCIPAL-->
+    <div class="layout">
+        <!--MENU-->
+        <section class="layout__menu">
+            <header class="menu__navbar">
+                <!--Logo principal-->
+                <div class="navbar__logo">
+                    <a href="#" class="navbar__link-logo">
+                        <img src="./assets/img/AJ/LogoAJ.png" class="navbar__logo-light" alt="ImagenLogo">
+                    </a>
+                </div>
+                <!--Boton de menu responsive-->
+                <div class="navbar__mobile-btn">
+                    <button class="mobile-btn__wrap">
+                        <span class="mobile-btn__line"></span>
+                        <span class="mobile-btn__line"></span>
+                        <span class="mobile-btn__line"></span>
+                    </button>
+
+                </div>
+                <!--Navegacion-->
+                <nav class="navbar__nav">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="#home" class="nav__title">INICIO</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#banner" class="nav__title">Nuestra Historia</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#services" class="nav__title">Detalles
+                                <i class="fa-regular fa-hourglass nav__icon"></i>
+                            </a>
+                            <ul class="nav__submenu">
+                                <li class="submenu__item">
+                                    <a href="#" class="submenu__title">Cardiologia</a>
+                                </li>
+                                <li class="submenu__item">
+                                    <a href="#" class="submenu__title">Neurologia</a>
+                                </li>
+                                <li class="submenu__item">
+                                    <a href="#" class="submenu__title">Pediatria</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#faqs" class="nav__title">Información útil</a>
+                        </li>
+                        <li class="nav__item-contact">
+                            <a href="#contact" class="nav__title-contact">Contacto</a>
+                        </li>
+                    </ul>
+                </nav>
+            </header>
+        </section>
+        <!--HOME-->
+        <section id="home" class="layout__home">
+            <div class="home__names">
+                <p class="home__name1">Arianeth</p>
+                <p class="home__amp">&</p>
+                <p class="home__name2">Javier</p>
+                <p class="home__date">15.11.25</p>
+            </div>
+            <div class="home__image">
+                <video class="home__video" autoplay muted loop playsinline>
+                    <source src="./assets/img/AJ/video.mp4" type="video/mp4">
+                    Tu navegador no soporta video.
+                </video>
+                <a href="#" class="home__button">DESCUBRE LOS DETALLES</a>
+            </div>
+            <div class="home__display">
+                <p class="home__phrase1">De la amistad más sincera,</p>
+                <p class="home__phrase2">nació nuestro para siempre</p>
+                <p class="home__where">Torreón, Mx.</p>
+                <img class="home__envelope" src="./assets/img/AJ/Ari y Javi web design-03.png" alt="envelope">
+            </div>
+            <div class="home__end">
+                <p class="home__end-phrase">La espera casi ha terminado.</p>
+
+                <!-- Flip Card -->
+                <div class="home__letter">
+                    <div class="letter">
+                        <div class="letter__inner">
+                            <div class="letter__imgfront">
+                                <img src="./assets/img/AJ/tarjeta monograma.png" alt="Front">
+                            </div>
+                            <div class="letter__imgback">
+                                <img src="./assets/img/AJ/tarjetaback.png" alt="Back">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="home__detail">
+                    <img class="home__detail-left" src="./assets/img/AJ/flechaleft.png" alt="detailhome">
+                    <p class="home__detail-text">FALTAN</p>
+                    <img class="home__detail-right" src="./assets/img/AJ/flecharight.png" alt="detailhome">
+                </div>
+            </div>
+        </section>
+        <!-- COUNTDOWN -->
+        <section id="countdown" class="layout__countdown">
+            <div class="countdown__numbers">
+                <div class="countdown__info">
+                    <p id="days" class="countdown__number">00</p>
+                    <p class="countdown__type">DIAS</p>
+                </div>
+                <div class="countdown__info">
+                    <p id="hours" class="countdown__number">00</p>
+                    <p class="countdown__type">HORAS</p>
+                </div>
+                <div class="countdown__info">
+                    <p id="minutes" class="countdown__number">00</p>
+                    <p class="countdown__type">MINUTOS</p>
+                </div>
+                <div class="countdown__info">
+                    <p id="seconds" class="countdown__number">00</p>
+                    <p class="countdown__type">SEGUNDOS</p>
+                </div>
+            </div>
+        </section>
+        <!--MARRIED-->
+        <section id="married" class="layout__married">
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+Arianeth+%26+Javier&dates=20251116T000000Z/20251116T060000Z&details=De+la+amistad+m%C3%A1s+sincera%2C+naci%C3%B3+nuestro+para+siempre.+Acomp%C3%A1%C3%B1anos+a+celebrar+el+gran+d%C3%ADa&location=Salon+Las+Palmas,+Torreon,+Coahuila,+Mexico&sf=true&output=xml"
+                target="_blank"><img class="married__calendar" src="./assets/img/AJ/buttoncalendar.png" alt="calendar">
+            </a>
+            <div class="married__title">
+                <p class="married__text">¡Nos casamos!</p>
+                <img class="married__detail" src="./assets/img/AJ/detailAJ.png" alt="">
+            </div>
+            <p class="married__description">Muy pronto celebraremos el inicio de nuestra vida juntos,
+                rodeados de quienes han sido parte de nuestra historia. <br><br>
+                Queremos compartir con ustedes una noche que recordaremos
+                siempre: elegante, íntima y llena de momentos inolvidables.
+            </p>
+            <img class="married__earings" src="./assets/img/AJ/earings.png" alt="earings">
+        </section>
+        <!--STORY-->
+        <section id="story" class="layout__story">
+
+        </section>
+        <!--Contact-->
+        <section id="contact" class="layout__contact">
+
+        </section>
+        <!--FAQS-->
+        <section id="faqs" class="layout__faqs">
+            <div class="display__title">
+                <div class="title__container">
+                    <p class="title__text">FAQs</p>
+                </div>
+                <div class="subtitle__container">
+                    <p class="subtitle__text">Respuestas a tus preguntas
+                    </p>
+                </div>
+                <div class="subtitle__subcontainer">
+                    <p class="subtitle__subtext">Obtén información rápida y clara sobre nuestros servicios, citas,
+                        soporte y más
+                    </p>
+                </div>
+            </div>
+
+            <div class="faqs__container">
+                <div class="faqs__item">
+                    <div class="faqs__question">
+                        <span>¿Cómo agendo una cita?</span>
+                        <span class="faq__icon">+</span>
+                    </div>
+                    <div class="faqs__answer">
+                        <p>Puedes agendar desde nuestro website o hacer una llamada para asistencia inmediata</p>
+                    </div>
+                </div>
+                <div class="faqs__item">
+                    <div class="faqs__question">
+                        <span>¿Aceptan pacientes sin cita?</span>
+                        <span class="faq__icon">+</span>
+                    </div>
+                    <div class="faqs__answer">
+                        <p>Claro que si, sin mayor problema, nuestro equipo de trabajo esta preparado 24/7 para
+                            atenderte</p>
+                    </div>
+                </div>
+                <div class="faqs__item">
+                    <div class="faqs__question">
+                        <span>¿Qué debo llevar a mi primer consulta?</span>
+                        <span class="faq__icon">+</span>
+                    </div>
+                    <div class="faqs__answer">
+                        Una Identificacion oficial, cualquier record medico, y una lista de la medicinas que este
+                        tomando en el momento.
+                    </div>
+                </div>
+                <div class="faqs__item">
+                    <div class="faqs__question">
+                        <span>¿Cómo agendo una cita?</span>
+                        <span class="faq__icon">+</span>
+                    </div>
+                    <div class="faqs__answer">
+                        <p>Puedes agendar desde nuestro website o hacer una llamada para asistencia inmediata</p>
+                    </div>
+                </div>
+                <div class="faqs__item">
+                    <div class="faqs__question">
+                        <span>¿Aceptan pacientes sin cita?</span>
+                        <span class="faq__icon">+</span>
+                    </div>
+                    <div class="faqs__answer">
+                        <p>Claro que si, sin mayor problema, nuestro equipo de trabajo esta preparado 24/7 para
+                            atenderte</p>
+                    </div>
+                </div>
+                <div class="faqs__item">
+                    <div class="faqs__question">
+                        <span>¿Qué debo llevar a mi primer consulta?</span>
+                        <span class="faq__icon">+</span>
+                    </div>
+                    <div class="faqs__answer">
+                        Una Identificacion oficial, cualquier record medico, y una lista de la medicinas que este
+                        tomando en el momento.
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!--PIE DE PAGINA-->
+        <footer id="footer" class="layout__footer">
+            <div class="footer__container">
+            </div>
+
+        </footer>
+    </div>
+</body>
+
+</html>

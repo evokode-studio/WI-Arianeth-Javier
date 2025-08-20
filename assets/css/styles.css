@@ -1,0 +1,986 @@
+/*VARIABLES*/
+:root {
+    --mx-width: 1320px;
+    --color-primary: #373214;
+    --color-primary-light: #37321477;
+    --color-secondary: #d2cdc7;
+    --color-title: #191716;
+    --color-subtitle: #ede9e8;
+    --color-detail: #71836b;
+}
+
+/*ESTILOS GENERALES*/
+html {
+    font-size: 62.5%;
+    /*definimos el rem*/
+    overflow-x: hidden;
+    /*esto significa que todo lo que sobre salga en x se esconda*/
+    scroll-behavior: unset;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+
+    font-size: 1.6rem;
+    font-family: 'LibreBaskerville', serif;
+    font-weight: 100;
+    line-height: 1.5;
+    color: var(--color-secondary);
+}
+
+.menu-mobile__logo-light {
+    display: block;
+
+}
+
+
+.navbar__logo-light {
+    display: block;
+    width: 5rem;
+    height: auto;
+}
+
+
+/*ESTRUCTURA LAYOUT*/
+
+.layout {
+    width: 100%;
+    /* ocupa todo el ancho disponible */
+    /* nunca pasa de tu variable (1320px) */
+    margin: 0 auto;
+    /* la centra siempre */
+    min-width: auto;
+    /* quita el min-width:1200px original */
+    box-sizing: border-box;
+    /* paddings/borders no suman ancho extra */
+    background-color: var(--color-primary);
+}
+
+/*Boton de responsive*/
+.navbar__mobile-btn {
+    display: none;
+    cursor: pointer;
+}
+
+.menu-mobile {
+    color: var(--color-primary);
+    visibility: hidden;
+    opacity: 0;
+
+    position: fixed;
+    z-index: 10;
+    width: 30rem;
+
+
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+
+
+    /* Fondo blanco con transparencia + blur */
+    background: rgba(255, 255, 255, 0.15);
+    /* Blanco tenue */
+    backdrop-filter: blur(10px);
+    top: 0;
+    left: -300px;
+    transition: all 300ms ease-in-out;
+    padding: 1rem;
+    padding-top: 0;
+    box-shadow: 0px 0px 85px 50px rgba(0, 0, 0, 0.5);
+    overflow-y: auto;
+
+
+}
+
+.menu-mobile__header {
+    flex-shrink: 0;
+    /* no se encoge */
+}
+
+.menu-mobile__body {
+    flex: 1;
+    /* ocupa todo el espacio disponible */
+    overflow-y: auto;
+    /* aquí vive el scroll */
+    font-size: 2rem;
+    font-style: italic;
+    font-weight: 100;
+    font-family: 'HelveticaNeue', Helvetica, sans-serif;
+    color: var(--color-primary);
+
+}
+
+.menu-mobile__bottom {
+    flex-shrink: 0;
+    /* siempre visible abajo */
+    font-style: italic;
+    font-weight: 100;
+    font-family: 'HelveticaNeue', Helvetica, sans-serif;
+}
+
+.menu-mobile--show {
+    visibility: visible;
+    opacity: 1;
+    left: 0;
+    z-index: 1000;
+
+}
+
+.menu-mobile__submenu {
+    display: none;
+    visibility: visible;
+    opacity: 1;
+
+    min-width: 100%;
+    padding: 0;
+    padding-bottom: 1rem;
+}
+
+
+/*ESTILOS MENU NAVEGACION Y CABECERA DE LA WEB*/
+
+.layout__menu {
+    width: 100%;
+    padding: 1rem 3rem;
+    font-family: 'HelveticaNeue', sans-serif;
+    letter-spacing: 1px;
+}
+
+.menu__navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /*los elementos centrados justo al medio*/
+    transition: all 0.3s ease-in-out;
+    background-color: transparent;
+}
+
+.menu__navbar--fixed {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9;
+
+    box-shadow: 0px 2px 10px 0 rgba(0, 0, 0, 0.1);
+    padding: 1.5rem 8rem;
+    backdrop-filter: blur(6px);
+    /* desenfoque detrás */
+}
+
+.navbar__logo {
+    /*imagen del logo hasta arriba*/
+    width: 187px;
+}
+
+.nav__list {
+    display: flex;
+    /*necesito los elementos cada uno al lado del otro en row*/
+    flex-direction: row;
+    justify-content: center;
+    /*acomodarlos*/
+    align-items: center;
+    gap: 0rem;
+
+}
+
+.nav__list>li {
+    display: flex;
+    align-items: center;
+}
+
+.nav__item {
+    /*posicion relat para trabajar con elementos after y befor para poder trabajar con posicion absoluta y que no se salgan*/
+    position: relative;
+    margin: 0 2rem;
+}
+
+/* Estilo base del enlace de contacto */
+.nav__title-contact {
+    position: relative;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    color: var(--color-secondary);
+    /* color inicial del texto */
+    border-radius: 30px;
+    border: 1px solid var(--color-primary);
+    background-color: var(--color-primary);
+    /* fondo original si lo hay */
+    transition: color 0.3s ease, background-color 0.3s ease;
+    z-index: 1;
+    /* asegurar que el texto quede encima */
+}
+
+/* Círculo expansivo detrás del texto */
+.nav__title-contact::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--color-secondary);
+    /* color que cubrirá el texto */
+    border-radius: 30px;
+    transform: scale(0);
+    transition: transform 0.4s ease;
+    z-index: -1;
+    /* detrás del texto */
+}
+
+/* Hover sobre el li que contiene el enlace */
+.nav__item-contact:hover .nav__title-contact::after {
+    transform: scale(1);
+    /* círculo aparece */
+}
+
+/* Invertimos colores del texto */
+.nav__item-contact:hover .nav__title-contact {
+    color: var(--color-primary);
+    /* ahora el texto toma el color del fondo original */
+}
+
+.nav__title {
+    position: relative;
+    /*por si tenemos que hacer algo dentro y se queda dentro de los limites*/
+    display: block;
+    font-weight: 500;
+    color: var(--color-text-body);
+    transition: all 300ms ease-in-out;
+    line-height: 3rem;
+}
+
+.nav__icon {
+    font-size: 1rem;
+    font-weight: 400;
+    padding-left: 0.2rem;
+    vertical-align: middle;
+    /*para que se quede en medio*/
+}
+
+.nav__title:hover {
+    color: var(--color-secondary);
+}
+
+.nav__title::before {
+    content: " ";
+    height: 0.15rem;
+    width: 0;
+    background-color: var(--color-secondary);
+    position: absolute;
+    /*para poder posicionar el elemento como yo quiera*/
+    bottom: 0.5rem;
+    /*para que la linea este debajo del texto de navegacion*/
+    left: 0;
+    opacity: 0;
+    transition: all 300ms linear;
+}
+
+.nav__title:hover::before {
+    /*esto es para que en vez de ser un elemento de subrayado, tenga un efecto de transicion*/
+    width: 100%;
+    opacity: 1;
+}
+
+.nav__submenu {
+    /*ahora a esconder los submenus*/
+    display: block;
+    position: absolute;
+    /*porque necesito que este de manera absoluta sobre cualquier cosa y oder controlar su posicion*/
+    top: 100%;
+    left: 2rem;
+    min-width: 19rem;
+    padding: 1.5rem 1rem;
+    border-radius: 0.4px;
+    background-color: var(--color-secondary);
+    box-shadow: 0px 13px 48px 0px rgba(0, 0, 0, 15%);
+    top: 5.5rem;
+
+    opacity: 0;
+    visibility: hidden;
+    /*no puedo clicarlos*/
+    transition: all 300ms ease-in-out;
+}
+
+.nav__icon {
+    transition: all 400ms ease-in-out;
+}
+
+.nav__item:hover .nav__icon {
+    transform: rotate(90deg);
+}
+
+.nav__language {
+    font-size: 2rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+
+/*transicion del menu*/
+.submenu__item {
+    opacity: 0;
+    transform: translateX(2rem);
+    transition: all 100ms ease-in-out;
+}
+
+.submenu__item:nth-child(1) {
+    transition-delay: 100ms;
+}
+
+.submenu__item:nth-child(2) {
+    transition-delay: 200ms;
+}
+
+.submenu__item:nth-child(3) {
+    transition-delay: 300ms;
+}
+
+.submenu__item:nth-child(4) {
+    transition-delay: 400ms;
+}
+
+.submenu__item:nth-child(5) {
+    transition-delay: 500ms;
+}
+
+.submenu__item:nth-child(6) {
+    transition-delay: 600ms;
+}
+
+
+.submenu__title {
+    display: block;
+    position: relative;
+    /*quiero que la posicion absolute que meta dentro de este actue dentro y no se salga*/
+    font-size: 1.4rem;
+    text-transform: capitalize;
+    text-decoration: none;
+    font-weight: 500;
+    color: var(--color-primary);
+    padding: 0.7rem 1.5rem;
+    transition: all 300ms ease-in-out;
+}
+
+.nav__item:hover>.nav__submenu {
+    /* el > solo selecciona hijos directos de nav__item*/
+    opacity: 1;
+    z-index: 999;
+    left: 0;
+    visibility: visible;
+}
+
+.nav__item:hover .submenu__item {
+    /*esto es especificamente para que los elementos por si solos tambien hagan transicion*/
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.submenu__title:hover {
+    color: var(--color-primary);
+}
+
+.submenu__title::after {
+    content: " ";
+    top: 50%;
+    left: 0;
+    position: absolute;
+    height: 0.2rem;
+    width: 0;
+    background-color: var(--color-primary);
+    transition: all 300ms ease-in-out;
+}
+
+.submenu__title:hover::after {
+    width: 100%;
+    /*para que tache todo*/
+}
+
+/*ENVELOPE=====================================================================*/
+
+/* ====== Contenedor del sobre ====== */
+.sobre-fixed {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    /* altura máxima de las orillas */
+    display: flex;
+    justify-content: space-between;
+    pointer-events: none;
+    z-index: 999;
+}
+
+/* Triángulos tipo sobre usando clip-path */
+.triangulo {
+    width: 50%;
+    height: 80px;
+    /* altura de la orilla */
+    background: var(--color-secondary);
+    clip-path: polygon(0% 100%, 50% 25%, 100% 100%);
+    /* 0% 100% = esquina inferior izquierda, 
+       50% 25% = punta central (baja 20px aprox),
+       100% 100% = esquina inferior derecha */
+    position: relative;
+}
+
+.triangulo.izquierda {
+    clip-path: polygon(100% 100%, 0% 25%, 0% 100%);
+}
+
+.triangulo.derecha {
+    clip-path: polygon(0% 100%, 100% 25%, 100% 100%);
+}
+
+/* Sombra difusa en el centro */
+.sobre-shadow {
+    position: fixed;
+    bottom: 0;
+    /* coincide con la punta central */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 8000px;
+    height: 60px;
+    background: rgba(0, 0, 0, 0.50);
+    filter: blur(12px);
+    border-radius: 50%;
+    z-index: 998;
+    pointer-events: none;
+}
+
+.sobre-fixed-text {
+    position: absolute;
+    bottom: 10%;
+    left: 1%;
+    color: var(--color-primary-light);
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+.sobre-fixed-text-date {
+    position: absolute;
+    bottom: 10%;
+    right: 1%;
+    color: var(--color-primary-light);
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+.sobre-fixed-img {
+    position: absolute;
+    left: 1rem;
+    bottom: 100%;
+    width: 7rem;
+    height: auto;
+}
+
+/*ESTILOS PARA EL BANNER COMPLETO*/
+
+/**/
+.layout__home {
+    padding: 0rem 5rem;
+}
+
+.home__names {
+    display: flex;
+    flex-direction: column;
+    /* columnas: cada p en su propia línea */
+    position: relative;
+    margin: 2rem 0;
+    width: 100%;
+    text-transform: uppercase;
+}
+
+/* Primera línea: Arianeth */
+.home__name1 {
+    text-align: left;
+    font-size: 18rem;
+    margin: 0;
+    line-height: 0.9;
+    letter-spacing: 10px;
+    animation: slideInLeft 1.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.home__amp {
+    text-align: center;
+    font-size: 18rem;
+    margin: 0.5rem 0;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+    animation-delay: 1.2s;
+}
+
+/* Tercera línea: Javier */
+.home__name2 {
+    text-align: right;
+    font-size: 18rem;
+    margin: 0;
+    line-height: 0.9;
+    letter-spacing: 10px;
+    animation: slideInRight 1.5s ease-out forwards;
+
+}
+
+/* Animación para Arianeth (entra desde la izquierda) */
+@keyframes slideInLeft {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Animación para Javier (entra desde la derecha) */
+@keyframes slideInRight {
+    0% {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Fecha en la esquina inferior izquierda */
+.home__date {
+    position: absolute;
+    bottom: 2rem;
+    /* ajusta según necesites */
+    left: 0;
+    font-size: 3rem;
+    font-style: italic;
+}
+
+.home__image {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    /* altura fija */
+    overflow: hidden;
+}
+
+.home__video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    min-height: 100%;
+    /* cubre todo el contenedor */
+    transform: translateY(0);
+    object-fit: cover;
+    /* recorta y mantiene proporción */
+    border-radius: 5px;
+}
+
+.home__img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    min-height: 100%;
+    /* para que siempre llene el contenedor */
+    transform: translateY(0);
+    /* posición inicial */
+    transition: transform 0.1s linear;
+}
+
+
+.home__button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-family: 'HelveticaNeue', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 100;
+    font-style: italic;
+    letter-spacing: 3px;
+    transform: translate(-50%, -50%);
+    padding: 1rem 2rem;
+    box-shadow: 0px 2px 10px 0 rgba(0, 0, 0, 0.5);
+    color: var(--color-secondary);
+    backdrop-filter: blur(6px);
+    border-radius: 25px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 300ms ease;
+}
+
+.home__button:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+.home__display {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    text-align: center;
+    gap: 1rem;
+    /* espacio opcional */
+    font-size: 5rem;
+    font-style: italic;
+    letter-spacing: 1px;
+    margin-top: 4rem;
+}
+
+/* Frases en primera fila */
+.home__phrase1 {
+    grid-column: 1;
+    /* izquierda */
+    justify-self: start;
+}
+
+.home__phrase2 {
+    grid-column: 2;
+    /* derecha */
+    justify-self: end;
+}
+
+/* "Where" centrado en la segunda fila */
+.home__where {
+    grid-column: 1 / 3;
+    /* ocupa ambas columnas */
+    justify-self: center;
+    margin-top: 10rem;
+    margin-bottom: 10rem;
+}
+
+/* Envelope en la tercera fila */
+.home__envelope {
+    grid-column: 1 / 3;
+    /* ocupa ambas columnas */
+    justify-self: center;
+    width: 800px;
+    /* ancho */
+    height: auto;
+}
+
+.home__end {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* horizontal */
+    align-items: center;
+    /* vertical */
+    text-align: center;
+}
+
+.home__letter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* ocupa pantalla completa */
+    perspective: 1000px;
+    /* efecto 3D */
+
+}
+
+.home__end-phrase {
+    font-size: 10rem;
+    margin: 10rem 0rem;
+}
+
+.letter {
+    width: 500px;
+    /* ajusta al tamaño de tu tarjeta */
+    height: 400px;
+    position: relative;
+}
+
+.letter__inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 1s ease;
+}
+
+.letter__inner.flipped {
+    transform: rotateY(180deg);
+}
+
+.letter__imgfront,
+.letter__imgback {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    object-fit: cover;
+    /* opcional, para que la imagen se ajuste */
+}
+
+.letter__imgback {
+    transform: rotateY(180deg);
+}
+
+/*DETAIL HOME---------------------------------------------------------*/
+.home__detail {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* centra la palabra */
+    align-items: center;
+    overflow: hidden;
+    margin-top: 20rem;
+}
+
+.home__detail-text {
+    font-family: 'HelveticaNeue', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 100;
+    margin: 0rem 10rem;
+    letter-spacing: 2px;
+}
+
+.home__detail-left {
+    width: 600px;
+}
+
+.home__detail-right {
+    width: 600px;
+}
+
+/*COUNTDOWN*/
+.layout__countdown {
+    width: 100%;
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    padding: 3rem;
+    font-family: AHelvetica, sans-serif;
+    font-weight: 100;
+}
+
+.countdown__numbers {
+    width: 100%;
+    display: flex;
+    flex: row;
+    justify-content: space-evenly;
+    font-weight: 100;
+
+}
+
+.countdown__info {
+    align-self: center;
+    text-align: center;
+    font-weight: 100;
+}
+
+.countdown__number {
+    font-size: 18rem;
+    font-weight: 100;
+    line-height: 1.1;
+}
+
+.countdown__type {
+    font-size: 2rem;
+    letter-spacing: 4px;
+}
+
+/*MARRIED*/
+.layout__married {
+    position: relative;
+    background-color: var(--color-detail);
+}
+
+/* Calendario circular */
+.layout__married {
+    display: flex;
+    flex-direction: column;
+    /* apila los elementos verticalmente */
+    align-items: center;
+    /* centra horizontalmente */
+    justify-content: center;
+    /* centra verticalmente dentro del contenedor */
+    text-align: center;
+    /* centra el texto dentro de los elementos */
+    padding: 2rem;
+    /* opcional: espacio interno */
+    position: relative;
+    /* por si quieres posicionar algo absolutamente dentro */
+
+}
+
+.married__calendar {
+    position: absolute;
+    /* ahora relativo al layout__married */
+    top: -100px;
+    /* ajusta para que la mitad superior quede al nivel de countdown/married */
+    right: 2%;
+    /* alineado a la derecha */
+    width: 200px;
+    /* ajusta al tamaño de tu círculo */
+    height: 200px;
+    transform: rotate(0deg);
+    z-index: 5;
+    animation: rotateCalendar 15s linear infinite;
+}
+
+/* Animación de rotación */
+@keyframes rotateCalendar {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.married__title {
+    display: flex;
+    flex-direction: column;
+    /* apilar texto y detalle verticalmente */
+    align-items: center;
+    /* centrar horizontalmente */
+    justify-content: center;
+    /* opcional, si quieres centrar vertical dentro del contenedor */
+    text-align: center;
+    /* centrar texto */
+    gap: 0.5rem;
+    /* espacio entre el texto y la imagen */
+}
+
+.married__text {
+    font-size: 10rem;
+    line-height: 0.9;
+    letter-spacing: 4px;
+    margin-top: 10rem;
+}
+
+.married__detail {
+    width: 15rem;
+    height: auto;
+
+}
+
+.married__description {
+    font-size: 3.5rem;
+    width: 110rem;
+    line-height: 0.9;
+    letter-spacing: 3px;
+    margin: 10rem 0rem;
+}
+
+.married__earings {
+    position: absolute;
+    width: 12rem;
+    height: auto;
+    border-radius: 15px;
+    bottom: 10%;
+    left: 10%;
+    transform: rotate(-10deg);
+    box-shadow: 0px 2px 10px 0 rgba(0, 0, 0, 0.3);
+}
+
+/**/
+
+/*FAQs*/
+.layout__faqs {
+    text-align: center;
+    padding: 4rem 2rem;
+
+}
+
+.faqs__container {
+    max-width: 45rem;
+    margin: auto;
+    margin-top: 5rem;
+}
+
+.faqs__item {
+    border-bottom: 1px solid var(--color-detail);
+    padding: 2rem 0rem;
+
+}
+
+.faqs__question {
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    color: var(--color-text);
+    font-size: 1.5rem;
+}
+
+.faq__icon {
+    border-radius: 20px;
+    padding: 0.3rem;
+    background-color: var(--color-primary);
+    transition: transform 0.3s ease;
+    font-size: 2rem;
+    color: var(--color-secondary);
+    line-height: 0.6;
+    box-shadow: 0px 2px 10px 0 rgba(0, 0, 0, 0.3);
+    width: 20px;
+    height: 20px;
+
+}
+
+.faqs__item.open .faq__icon {
+    transform: rotate(45deg);
+}
+
+.faqs__answer {
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    transition: max-height 0.4s ease, opacity 0.3s ease;
+    text-align: left;
+    font-size: 1.4rem;
+    font-style: italic;
+    color: var(--color-description);
+
+
+}
+
+.faqs__item.open .faqs__answer {
+    opacity: 1;
+}
+
+
+.faqs__display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+
+.faqs__qtext {
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

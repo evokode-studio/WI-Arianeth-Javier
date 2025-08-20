@@ -1,0 +1,25 @@
+
+/* -----------------------------
+   LIBRE BASKERVILLE
+------------------------------*/
+
+@font-face {
+  font-family: 'LibreBaskerville';
+  src: url('./assets/fonts/LibreBaskerville-Regular.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'LibreBaskerville';
+  src: url('./assets/fonts/LibreBaskerville-Italic.ttf') format('truetype');
+  font-weight: 100;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'LibreBaskerville';
+  src: url('./assets/fonts/LibreBaskerville-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
