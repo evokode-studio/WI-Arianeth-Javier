@@ -36,11 +36,12 @@
     margin: 0rem 4rem;
     letter-spacing: 2px;
   }
+
   .married__calendar {
     width: 150px;
     /* ajusta al tamaño de tu círculo */
     height: 150px;
-}
+  }
 
 }
 
@@ -76,24 +77,28 @@
     top: -50px;
     width: 140px;
     height: 140px;
-}
+  }
 
-.married__text{
+  .married__text,
+  .subtitle__text {
     font-size: 7rem;
     line-height: 0.9;
     letter-spacing: 4px;
     margin-top: 7rem;
-}
-.married__detail {
+  }
+
+  .married__detail {
     width: 9rem;
     height: auto;
 
-}
-.married__description{
+  }
+
+  .married__description,
+  .subtitle__subtext {
     font-size: 2.5rem;
     width: 80rem;
     margin: 8rem 0rem;
-}
+  }
 }
 
 @media(max-width: 1200px) {
@@ -217,32 +222,43 @@
   .home__detail-right {
     width: 300px;
   }
-    .countdown__number {
+
+  .countdown__number {
     font-size: 15rem;
-}
+  }
+
   .married__calendar {
     top: -50px;
     width: 110px;
     height: 110px;
-}
+  }
 
-.married__text{
+  .married__text,
+  .subtitle__text {
     font-size: 5rem;
     letter-spacing: 2px;
     margin-top: 5rem;
-}
-.married__detail {
+  }
+
+  .married__detail {
     width: 7rem;
-}
-.married__description{
+  }
+
+  .married__description,
+  .subtitle__subtext {
     font-size: 1.5rem;
     width: 60rem;
     margin: 5rem 0rem;
-}
-.married__earings{
-    width: 8rem;
-}
+  }
 
+  .married__earings {
+    width: 8rem;
+  }
+
+  .sobre-fixed-img {
+    bottom: 90%;
+    width: 4rem;
+  }
 }
 
 @media(max-width: 900px) {
@@ -250,12 +266,14 @@
   .home__display {
     font-size: 2.5rem;
   }
+
   .countdown__number {
     font-size: 12rem;
-}
-.countdown__type{
+  }
+
+  .countdown__type {
     font-size: 1.8rem;
-}
+  }
 
 }
 
@@ -286,17 +304,20 @@
   .home__detail-right {
     width: 250px;
   }
+
   .countdown__number {
     font-size: 10rem;
-}
-.countdown__type{
+  }
+
+  .countdown__type {
     font-size: 1.5rem;
-}
+  }
+
   .married__calendar {
     top: -40px;
     width: 90px;
     height: 90px;
-}
+  }
 }
 
 @media(max-width: 700px) {
@@ -323,29 +344,37 @@
   .home__detail-right {
     width: 200px;
   }
+
   .countdown__number {
     font-size: 9rem;
-}
-.countdown__type{
+  }
+
+  .countdown__type {
     font-size: 1.5rem;
-}
-.married__text{
+  }
+
+  .married__text,
+  .subtitle__text {
     font-size: 3rem;
     margin-top: 3rem;
-}
-.married__detail {
+  }
+
+  .married__detail {
     width: 5rem;
-}
-.married__description{
+  }
+
+  .married__description,
+  .subtitle__subtext {
     font-size: 1.5rem;
     width: 50rem;
     letter-spacing: 1px;
     margin: 5rem 0rem;
-}
-.married__earings{
+  }
+
+  .married__earings {
     width: 6rem;
     border-radius: 7px;
-}
+  }
 }
 
 @media(max-width: 680px) {
@@ -361,18 +390,22 @@
     font-size: 4.5rem;
     margin: 8rem 0rem;
   }
+
   .married__detail {
     width: 4rem;
-}
-.married__description{
+  }
+
+  .married__description,
+  .subtitle__subtext {
     font-size: 1.2rem;
     width: 40rem;
     margin: 4rem 0rem;
-}
-.married__earings{
+  }
+
+  .married__earings {
     width: 6rem;
     border-radius: 7px;
-}
+  }
 }
 
 @media(max-width: 620px) {
@@ -424,16 +457,38 @@
     width: 180px;
   }
 
+  .letter {
+    width: 300px;
+    /* ajusta al tamaño de tu tarjeta */
+    height: 200px;
+  }
+
 }
 
 @media(max-width: 550px) {
+  .home__name1 {
+    font-size: 5rem;
+  }
+
+  .home__name2 {
+    font-size: 5.5rem;
+  }
+
+  .home__amp {
+    font-size: 5rem;
+  }
+
+  .home__date {
+    font-size: 1.5rem;
+  }
+
   .home__end-phrase {
     font-size: 3.7rem;
   }
 
   .home__detail-text {
     font-size: 1.5rem;
-    
+
   }
 
   .home__detail-left {
@@ -445,25 +500,51 @@
     width: 160px;
     height: 25px;
   }
+
   .countdown__number {
-    font-size: 8rem;
-}
-.countdown__type{
+    font-size: 6rem;
+  }
+
+  .countdown__type {
     font-size: 1.5rem;
     letter-spacing: 2px;
-}
+  }
+
   .married__calendar {
     top: -30px;
     width: 90px;
     height: 90px;
-}
-.menu-mobile {
+  }
+
+  .menu-mobile {
     width: 25rem;
-}
+  }
 
 }
+@media(max-width: 500px) {
+  
+  .married__description,
+  .subtitle__subtext {
+    font-size: 1.2rem;
+    width: 35rem;
+    margin: 4rem 0rem;
+  }
 
-@media(max-width: 400px) {}
+  .married__earings {
+    width: 4rem;
+    border-radius: 7px;
+  }
+}
+@media(max-width: 400px) {
+  .countdown__number {
+    font-size: 4.5rem;
+  }
+
+  .countdown__type {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+  }
+}
 
 /*NAVEGACION RESPONSIVE*/
 
