@@ -194,9 +194,12 @@ body {
 .nav__item {
     /*posicion relat para trabajar con elementos after y befor para poder trabajar con posicion absoluta y que no se salgan*/
     position: relative;
-    margin: 0 2rem;
+    margin: 0 4rem;
 }
-
+.nav__title,
+.nav__title-contact{
+    font-size: 2rem;
+}
 /* Estilo base del enlace de contacto */
 .nav__title-contact {
     position: relative;
@@ -250,7 +253,7 @@ body {
 }
 
 .nav__icon {
-    font-size: 1rem;
+    font-size: 1.5rem;
     font-weight: 400;
     padding-left: 0.2rem;
     vertical-align: middle;
@@ -485,11 +488,12 @@ body {
 }
 
 .home__names {
+    position: relative;
     display: flex;
     flex-direction: column;
     /* columnas: cada p en su propia línea */
     position: relative;
-    margin: 2rem 0;
+    margin: 8rem 0;
     width: 100%;
     text-transform: uppercase;
 }
@@ -499,7 +503,7 @@ body {
     text-align: left;
     font-size: 18rem;
     margin: 0;
-    line-height: 0.9;
+    line-height: 1.5;
     letter-spacing: 10px;
     animation: slideInLeft 1.5s ease-out forwards;
 }
@@ -528,7 +532,7 @@ body {
     text-align: right;
     font-size: 18rem;
     margin: 0;
-    line-height: 0.9;
+    line-height: 1.5;
     letter-spacing: 10px;
     animation: slideInRight 1.5s ease-out forwards;
 
@@ -562,12 +566,11 @@ body {
 
 /* Fecha en la esquina inferior izquierda */
 .home__date {
-    position: absolute;
-    bottom: 2rem;
-    /* ajusta según necesites */
-    left: 0;
-    font-size: 3rem;
-    font-style: italic;
+  position: absolute;
+  left: 0;
+  bottom: 10%; /* o top: 50% con transform si quieres ajustar fino */
+  font-size: 3rem;
+  font-style: italic;
 }
 
 .home__image {
@@ -612,7 +615,7 @@ body {
     left: 50%;
     font-family: 'HelveticaNeue', sans-serif;
     font-size: 2.5rem;
-    font-weight: 100;
+    font-weight: 500;
     font-style: italic;
     letter-spacing: 3px;
     transform: translate(-50%, -50%);
@@ -747,7 +750,7 @@ body {
     /* centra la palabra */
     align-items: center;
     overflow: hidden;
-    margin-top: 20rem;
+    margin-top: 40rem;
 }
 
 .home__detail-text {
@@ -806,10 +809,6 @@ body {
 .layout__married {
     position: relative;
     background-color: var(--color-detail);
-}
-
-/* Calendario circular */
-.layout__married {
     display: flex;
     flex-direction: column;
     /* apila los elementos verticalmente */
@@ -819,16 +818,15 @@ body {
     /* centra verticalmente dentro del contenedor */
     text-align: center;
     /* centra el texto dentro de los elementos */
-    padding: 2rem;
+    padding: 10rem 2rem;
     /* opcional: espacio interno */
     position: relative;
     /* por si quieres posicionar algo absolutamente dentro */
-
 }
+
 
 .married__calendar {
     position: absolute;
-    /* ahora relativo al layout__married */
     top: -100px;
     /* ajusta para que la mitad superior quede al nivel de countdown/married */
     right: 2%;
@@ -864,6 +862,7 @@ body {
     /* centrar texto */
     gap: 0.5rem;
     /* espacio entre el texto y la imagen */
+    margin-bottom: 10rem;
 }
 
 .married__text,
@@ -888,8 +887,8 @@ body {
 .subtitle__subtext {
     font-size: 3.5rem;
     width: 110rem;
-    line-height: 0.9;
-    letter-spacing: 3px;
+    line-height: 1.5;
+    letter-spacing: 5px;
     margin: 10rem 0rem;
     text-align: center; 
 }
