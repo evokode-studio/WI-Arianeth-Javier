@@ -158,6 +158,11 @@
   .home__detail-right {
     width: 350px;
   }
+
+  .logo__aj__img {
+    width: 60px;
+    height: auto;
+  }
 }
 
 @media(max-width: 1000px) {
@@ -227,6 +232,10 @@
     font-size: 15rem;
   }
 
+  .married__title {
+    margin-bottom: 2rem;
+  }
+
   .married__calendar {
     top: -50px;
     width: 110px;
@@ -252,7 +261,7 @@
   }
 
   .married__earings {
-    width: 8rem;
+    width: 10rem;
   }
 
   .sobre-fixed-img {
@@ -345,6 +354,11 @@
     width: 200px;
   }
 
+  .home__break {
+    display: block;
+    /* al bajar de 700px hacen salto de línea */
+  }
+
   .countdown__number {
     font-size: 9rem;
   }
@@ -372,7 +386,7 @@
   }
 
   .married__earings {
-    width: 6rem;
+    width: 9rem;
     border-radius: 7px;
   }
 }
@@ -403,7 +417,7 @@
   }
 
   .married__earings {
-    width: 6rem;
+    width: 8rem;
     border-radius: 7px;
   }
 }
@@ -463,6 +477,10 @@
     height: 200px;
   }
 
+  .logo__aj__img {
+    width: 50px;
+    height: auto;
+  }
 }
 
 @media(max-width: 550px) {
@@ -521,8 +539,9 @@
   }
 
 }
+
 @media(max-width: 500px) {
-  
+
   .married__description,
   .subtitle__subtext {
     font-size: 1.2rem;
@@ -531,10 +550,11 @@
   }
 
   .married__earings {
-    width: 4rem;
+    width: 6rem;
     border-radius: 7px;
   }
 }
+
 @media(max-width: 400px) {
   .countdown__number {
     font-size: 4.5rem;
@@ -550,7 +570,7 @@
 
 .mobile-btn__wrap {
   background-color: transparent;
-  border: 0.5px solid var(--color-primary-light);
+  border: none;
   height: 5rem;
   width: 5rem;
   border-radius: 50%;
@@ -565,7 +585,6 @@
 
 .mobile-btn__wrap:hover {
   background-color: var(--color-primary-light);
-  border: 0.5px solid var(--color-primary);
 }
 
 .mobile-btn__wrap:hover .mobile-btn__line {
@@ -613,7 +632,7 @@
   background-color: transparent;
   height: 30px;
   width: 40px;
-  border: 1.5px solid var(--color-primary-light);
+  border: none;
   border-radius: 50px;
   align-items: center;
   justify-content: center;
@@ -628,7 +647,6 @@
 }
 
 .menu-mobile__close:hover {
-  background-color: var(--color-primary-light);
   color: var(--color-secondary);
 
 }
@@ -686,8 +704,9 @@
 }
 
 .menu-mobile__item-contact {
-  border: 1px solid var(--color-primary);
-  border-radius: 5px;
+  border: 2px solid var(--color-primary);
+  border-radius: 2px;
+  font-weight: 700;
   width: 100%;
   text-align: center;
   padding: 1rem;
@@ -700,7 +719,7 @@
 
 .menu-mobile__title-contact {
   color: var(--color-primary);
-  font-weight: thin;
+  font-size: 2rem;
 }
 
 .menu-mobile__div {

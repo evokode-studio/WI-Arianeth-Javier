@@ -16,42 +16,46 @@
     <link rel="stylesheet" href="./assets/css/responsive.css">
     <!--<link rel="stylesheet" href="./assets/css/dark.css">-->
     <!--Cargar JS-->
-    <script src="./assets/js/menu-mobile.js"></script>
-    <script src="./assets/js/countdown.js"></script>
-    <script src="./assets/js/navbar-fixed.js"></script>
-    <script src="./assets/js/home-img-scroll.js"></script>
-    <script src="./assets/js/letter-scroll.js"></script>
-    <script src="./assets/js/detail-scroll.j"></script>
-    <script src="./assets/js/faqs.js"></script>
+    <script src="./assets/js/menu-mobile.js" defer></script>
+    <script src="./assets/js/navbar-fixed.js" defer></script>
+    <script src="./assets/js/home-img-scroll.js" defer></script>
+    <script src="./assets/js/home-phrase.js" defer></script>
+    <script src="./assets/js/letter-scroll.js" defer></script>
+    <script src="./assets/js/faltan.js" defer></script>
+    <script src="./assets/js/countdown.js" defer></script>
+    <script src="./assets/js/married-text.js" defer></script>
+    <script src="./assets/js/faqs.js" defer></script>
     <!-- Título único y descriptivo -->
     <title>Arianeth & Javier | 15.11.25 </title>
 
     <!-- Meta descripción para motores de búsqueda -->
-    <meta name="description" content="Soluciones profesionales para Diseño y Desarrollo Web por Erik Vigil">
-    <!-- Palabras clave (menos usadas hoy, pero pueden ayudar) -->
-    <meta name="keywords" content="Diseño, Vigil, Desarrollo">
-
+    <meta name="description" content="Nos Casamos!">
     <!-- Autor -->
-    <meta name="author" content="Erik Vigil López">
+    <meta name="author" content="Evokode-Studio">
 
     <!-- Enlace al favicon -->
     <link rel="icon" href="./assets/img/AJ/monograma-05.png" type="image/x-icon">
 
-    <!-- Etiquetas sociales para mejorar la apariencia al compartir en redes -->
+    <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
     <meta property="og:title" content="Arianeth & Javier | 15.11.25">
-    <meta property="og:description" content="Nos  Casamos !">
-    <meta property="og:image" content="https://evokode-studio.github.io/Develop/assets/img/logo1.png">
-    <meta property="og:url" content="https://evokode-studio.github.io/Develop/">
+    <meta property="og:description" content="De la amistad más sincera, nació nuestro para siempre.">
+    <meta property="og:image"
+        content="https://evokode-studio.github.io/WI-Arianeth-Javier/assets/img/AJ/tarjetamonograma.png">
+    <meta property="og:url" content="https://evokode-studio.github.io/WI-Arianeth-Javier/">
     <meta property="og:type" content="website">
-
-    <!--Twitter Cards-->
+    <meta property="og:locale" content="es_MX">
+    <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Develop Erik Vigil">
-    <meta name="twitter:description" content="Realizamos diseños profesionales, potentes y precisos">
-    <meta name="twitter:image" content="https://evokode-studio.github.io/Develop/assets/img/logo1.png">
+    <meta name="twitter:title" content="A&J">
+    <meta name="twitter:description" content="De la amistad más sincera...">
+    <meta name="twitter:image"
+        content="https://evokode-studio.github.io/WI-Arianeth-Javier/assets/img/AJ/tarjetamonograma.png">
+    <!-- Canonical (para evitar contenido duplicado) -->
+    <link rel="canonical" href="https://evokode-studio.github.io/WI-Arianeth-Javier/">
 
 
 </head>
+
 
 <body>
     <!--MENU NAVEGACION RESPONSIVE -->
@@ -97,7 +101,7 @@
                         </ul>
                     </li>
                     <li class="menu-mobile__item">
-                        <a href="#faqs" class="menu-mobile__title">Información útil</a>
+                        <a href="#faqs" class="menu-mobile__title">Información Útil</a>
                     </li>
                 </ul>
             </nav>
@@ -116,13 +120,9 @@
     </div>
     <!-- Sombra central difusa -->
     <div class="sobre-shadow"></div>
-    <!-- Triángulos tipo sobre -->
-    <div class="sobre-fixed">
-        <div class="triangulo izquierda"></div>
-        <div class="triangulo derecha"></div>
-        <p class="sobre-fixed-text">Arianeth & Javier</p>
-        <p class="sobre-fixed-text-date">15.11.25</p>
-        <img class="sobre-fixed-img" src="./assets/img/AJ/monograma-07.png" alt="logoAJ">
+    <!-- Logo hasta abajo -->
+    <div class="logo__aj">
+        <img class="logo__aj__img" src="./assets/img/AJ/monograma-07.png" alt="monograma-07">
     </div>
     <!--LAYOUT PRINCIPAL-->
     <div class="layout">
@@ -154,9 +154,7 @@
                             <a href="#banner" class="nav__title">Nuestra Historia</a>
                         </li>
                         <li class="nav__item">
-                            <a href="#services" class="nav__title">Detalles
-                                <i class="fa-regular fa-circle-question nav__icon"></i>
-                            </a>
+                            <a href="#services" class="nav__title">Detalles</a>
                             <ul class="nav__submenu">
                                 <li class="submenu__item">
                                     <a href="#" class="submenu__title">Cardiologia</a>
@@ -170,7 +168,7 @@
                             </ul>
                         </li>
                         <li class="nav__item">
-                            <a href="#faqs" class="nav__title">Información útil</a>
+                            <a href="#faqs" class="nav__title">Información Útil</a>
                         </li>
                         <li class="nav__item-contact">
                             <a href="#contact" class="nav__title-contact">Contacto</a>
@@ -195,13 +193,14 @@
                 <a href="#" class="home__button">DESCUBRE LOS DETALLES</a>
             </div>
             <div class="home__display">
-                <p class="home__phrase1">De la amistad más sincera,</p>
-                <p class="home__phrase2">nació nuestro para siempre</p>
+                <p class="home__phrase1">De la amistad <span class="home__break">más sincera,</span> </p>
+                <p class="home__phrase2">nació nuestro <span class="home__break">para siempre.</span></p>
                 <p class="home__where">Torreón, Mx.</p>
                 <img class="home__envelope" src="./assets/img/AJ/Ari y Javi web design-03.png" alt="envelope">
             </div>
             <div class="home__end">
-                <p class="home__end-phrase">La espera casi ha terminado.</p>
+                <p class="home__end-phrase">La espera casi<span class="home__break"> ha terminado<span
+                            class="home__cursor">.</span></span></p>
 
                 <!-- Flip Card -->
                 <div class="home__letter">
@@ -251,13 +250,15 @@
                 target="_blank"><img class="married__calendar" src="./assets/img/AJ/buttoncalendar.png" alt="calendar">
             </a>
             <div class="married__title">
-                <p class="married__text">¡Nos casamos!</p>
-                <img class="married__detail" src="./assets/img/AJ/detailAJ.png" alt="detailmarried">
+                <p class="married__text fade-up fade-delay-1">¡Nos casamos!</p>
+                <img class="married__detail fade-up fade-delay-2" src="./assets/img/AJ/detailAJ.png"
+                    alt="detailmarried">
             </div>
-            <p class="married__description">Muy pronto celebraremos el inicio de nuestra vida juntos,
-                rodeados de quienes han sido parte de nuestra historia. <br><br>
-                Queremos compartir con ustedes una noche que recordaremos
-                siempre: elegante, íntima y llena de momentos inolvidables.
+            <p class="married__description fade-up fade-delay-3">
+                Muy pronto celebraremos el inicio de nuestra vida juntos,<span class="home__break">
+                    rodeados de quienes han sido parte de nuestra historia. </span><br><br>
+                Queremos compartir con ustedes <span class="home__break">una noche que recordaremos
+                    siempre:</span> elegante, íntima y llena de momentos inolvidables.
             </p>
             <img class="married__earings" src="./assets/img/AJ/earings.png" alt="earings">
         </section>
