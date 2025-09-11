@@ -7,6 +7,8 @@
     --color-title: #191716;
     --color-subtitle: #ede9e8;
     --color-detail: #71836b;
+    --schedule-img-max: 800px;
+    --schedule-img-min: 800px;
 }
 
 /*ESTILOS GENERALES*/
@@ -155,20 +157,25 @@ body {
     /*los elementos centrados justo al medio*/
     transition: all 0.3s ease-in-out;
     background-color: transparent;
-    opacity: 0; /* empieza invisible */
-  animation: fadeDown 0.8s ease-out forwards; /* forwards para mantener el estado final */
-  animation-delay: 0.2s; /* opcional, para un pequeño delay al cargar */
+    opacity: 0;
+    /* empieza invisible */
+    animation: fadeDown 0.8s ease-out forwards;
+    /* forwards para mantener el estado final */
+    animation-delay: 0.2s;
+    /* opcional, para un pequeño delay al cargar */
 }
+
 /* Animación de fade-in desde arriba */
 @keyframes fadeDown {
-  0% {
-    opacity: 0;
-    transform: translateY(-20px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .menu__navbar--fixed {
@@ -634,6 +641,7 @@ body {
     display: inline;
     /* por defecto siguen en línea */
 }
+
 .home__cursor {
     display: inline-block;
     width: auto;
@@ -642,10 +650,15 @@ body {
 
 /* Animación de parpadeo */
 @keyframes blink {
-    0%, 50%, 100% {
+
+    0%,
+    50%,
+    100% {
         opacity: 1;
     }
-    25%, 75% {
+
+    25%,
+    75% {
         opacity: 0;
     }
 }
@@ -752,7 +765,8 @@ body {
     align-items: center;
     overflow: hidden;
     margin-top: 40rem;
-    gap: 2rem; /* espacio entre imágenes y texto */
+    gap: 2rem;
+    /* espacio entre imágenes y texto */
 }
 
 /* Texto central */
@@ -762,7 +776,8 @@ body {
     font-weight: 100;
     margin: 0 2rem;
     letter-spacing: 2px;
-    z-index: 2; /* siempre arriba */
+    z-index: 2;
+    /* siempre arriba */
 }
 
 /* Imagen izquierda */
@@ -775,16 +790,19 @@ body {
 
 /* Posición inicial para animación */
 .home__detail-left {
-    transform: translateX(150%); /* empieza desde fuera a la derecha */
+    transform: translateX(150%);
+    /* empieza desde fuera a la derecha */
 }
 
 .home__detail-right {
-    transform: translateX(-150%); /* empieza desde fuera a la izquierda */
+    transform: translateX(-150%);
+    /* empieza desde fuera a la izquierda */
 }
 
 /* Animación al hacer scroll */
 .animate-detail-left {
-    transform: translateX(0); /* queda en su posición natural */
+    transform: translateX(0);
+    /* queda en su posición natural */
     opacity: 1;
 }
 
@@ -973,6 +991,7 @@ body {
     transform: rotate(-10deg);
     box-shadow: 0px 2px 10px 0 rgba(0, 0, 0, 0.3);
 }
+
 /* Estado inicial: invisible y un poquito desplazado hacia abajo */
 .fade-up {
     opacity: 0;
@@ -987,23 +1006,303 @@ body {
 }
 
 /* Puedes agregar delays con clases adicionales */
-.fade-delay-1 { transition-delay: 0.3s; }
-.fade-delay-2 { transition-delay: 0.6s; }
-.fade-delay-3 { transition-delay: 0.9s; }
+.fade-delay-1 {
+    transition-delay: 0.3s;
+}
 
-/**/
+.fade-delay-2 {
+    transition-delay: 0.6s;
+}
+
+.fade-delay-3 {
+    transition-delay: 0.9s;
+}
+
+/*SCHEDULE*/
+.layout__schedule {
+    background-color: var(--color-secondary);
+    padding: 10rem 2rem;
+}
+
+.schedule__title {
+    color: var(--color-detail);
+}
+
+.schedule__display {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6rem;
+    /* separacion horizontal; ajusta a tu gusto */
+    justify-items: center;
+    align-items: start;
+    width: 100%;
+    margin: 0 auto;
+    grid-auto-rows: 1fr;
+    /* force equal row heights if needed */
+    margin-bottom: 5rem;
+}
+
+/* Cada item: layout vertical con filas fijas para imagen -> subtitulo -> texto -> boton */
+.schedule__item {
+    display: grid;
+    grid-template-rows: auto var(--schedule-img-height) auto 1fr auto;
+    /* la var --schedule-img-height definida más abajo */
+    gap: 1.25rem;
+    width: 100%;
+    /* ajusta si quieres items más angostos */
+    align-items: start;
+    text-align: center;
+    box-sizing: border-box;
+    transition: transform 0.4s ease;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    opacity: 0;
+}
+
+/* variable dinámica para la altura de zona de imagen (responsiva) */
+.schedule__item {
+    /* calculamos la altura deseada: escala entre min y max según vh */
+    --schedule-img-height: clamp(var(--schedule-img-min), 45vh, var(--schedule-img-max));
+}
+
+.schedule__item:hover {
+    transform: translateY(-10px);
+}
+
+.schedule__item:hover .schedule__img1 {
+    transform: rotate(0deg);
+    transform: scale(1.05);
+}
+
+.schedule__item:hover .schedule__img2 {
+    transform: rotate(0deg);
+    transform: scale(1.05);
+}
+
+.schedule__item.visible{
+    opacity: 1;
+    transform: translateY(0);
+}
+/* wrapper de imagen — reserva espacio idéntico para ambas imágenes */
+.schedule__img-wrap {
+    width: 100%;
+    height: var(--schedule-img-height);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+    /* dejamos que la rotación pueda sobresalir visualmente */
+    pointer-events: none;
+    /* por si alguna imagen tiene overlays */
+}
+
+.schedule__hour {
+    font-size: 5rem;
+    color: var(--color-primary);
+    font-style: italic;
+    letter-spacing: 5px;
+    line-height: 0.5;
+}
+
+/* imagen interna: la escalamos para que quepa en el wrapper sin deformar */
+.schedule__img {
+    display: block;
+    transition: transform .4s ease-out;
+    pointer-events: auto;
+}
+
+/* mantiene tu rotacion visual */
+/* si quieres mantener exactamente lo que ya tenías: */
+.schedule__img1 {
+    transform: rotate(-5deg);
+    height: 750px;
+    width: auto;
+}
+
+.schedule__img2 {
+    transform: rotate(5deg);
+    height: 700px;
+    width: auto;
+}
+
+/* tipografías y bloques textual: ya los tenías, solo aseguramos min-height si quieres */
+.schedule__subtitle {
+    font-size: 4rem;
+    line-height: 1;
+    min-height: calc(2 * 2.2rem);
+    /* reserva espacio si una tiene 2 líneas; ajusta si necesario */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1rem;
+    color: var(--color-primary);
+}
+
+.schedule__text {
+    font-size: 2.5rem;
+    line-height: 1.15;
+    color: var(--color-primary);
+    /* permite que el bloque de texto sea flexible y empuje el botón al final */
+    margin: 0;
+    padding: 0 1rem;
+    margin-top: 2rem;
+    letter-spacing: 4px;
+}
+
+/* botón al final */
+.schedule__button {
+    background-color: var(--color-detail);
+    border: 1px solid var(--color-detail);
+    color: var(--color-secondary);
+    font-size: 2.4rem;
+    padding: 1.5rem 4rem;
+    line-height: 0.9;
+    border-radius: 40px;
+    justify-self: center;
+    margin-top: 5rem;
+    transition: all 300ms ease-in-out;
+    box-shadow: 0px 2px 10px 0 rgba(0, 0, 0, 0.3);
+}
+
+.schedule__button:hover {
+    background-color: var(--color-secondary);
+    border: 1px solid var(--color-detail);
+    color: var(--color-detail);
+}
+/*BANK*/
+.span__italic {
+    font-style: italic;
+}
+
+.span__bold {
+    font-weight: bold;
+}
+
+.fade-in-on-scroll {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    will-change: opacity, transform;
+}
+
+.fade-in-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.fade-in-opacity {
+  opacity: 0;
+  transition: opacity 0.4s ease-out;
+  will-change: opacity;
+}
+
+.fade-in-opacity.visible {
+  opacity: 1;
+}
+.bank__info{
+    color: var(--color-subtitle);
+    text-decoration: underline;
+    font-style: italic;
+}
+.bank__title{
+    margin-top: 20rem;
+}
+.bank__subtitle {
+    font-size: 7rem;
+    line-height: 1.2;
+    margin-top: 7rem;
+    z-index: 1;
+}
+
+.bank__text {
+    font-size: 4.5rem;
+    margin-top: 7rem;
+}
+
+.bank__img {
+    display: block;
+    max-width: 50%;
+    height: auto;
+}
+
+.bank__img-wrap {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    width: 100%;
+}
+
+.copy-icon {
+    position: absolute;
+    bottom: 21%;
+    right: 36%;
+    width: 27px;
+    height: 40px;
+    background: url('https://cdn-icons-png.flaticon.com/512/1828/1828911.png') no-repeat center center;
+    background-size: contain;
+    pointer-events: none;
+    transition: transform 0.2s ease;
+}
+.copy-message {
+  position: absolute;
+  bottom: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  font-size: 1.4rem;
+  padding: 6px 12px;
+  border-radius: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.copy-message.show {
+  opacity: 1;
+}
+.copy-icon:active {
+    transform: scale(1.2);
+}
 
 /*FAQs*/
 .layout__faqs {
+    background-image: url(../img/AJ/pexels-bg.jpg);
     text-align: center;
     padding: 4rem 2rem;
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* 🔹 Ajusta la altura automáticamente */
+    background-position: center top;
+    width: 100%;
+    height: 250vh;
+    min-height: auto;
+    max-height: 2000px;
 
 }
 
+.faqs__img {
+    position: absolute;
+    left: 30vw;
+    top: 90vh;
+    width: 50vw;
+    height: auto;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
 .faqs__container {
-    max-width: 45rem;
-    margin: auto;
-    margin-top: 5rem;
+    position: absolute;
+    left: 60vw;
+    top: 150vh;
+    transform: translate(-50%, -50%);
+    background-color: var(--color-primary);
+    padding: 14rem;
+    width: 63vw;
+    z-index: 2;
+    box-shadow: 0px 2px 10px 0 rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
 }
 
 .faqs__item {
@@ -1015,23 +1314,24 @@ body {
 .faqs__question {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     cursor: pointer;
-    color: var(--color-text);
-    font-size: 1.5rem;
+    color: var(--color-subtitle);
+    font-size: 3.5rem;
+    font-style: italic;
+    font-weight: 100;
+    letter-spacing: 2px;
 }
-
+.faqs__container > .faqs__item:last-child {
+  border-bottom: none;
+}
 .faq__icon {
-    border-radius: 20px;
-    padding: 0.3rem;
-    background-color: var(--color-primary);
+    border: none;
+    background-color: transparent;
     transition: transform 0.3s ease;
-    font-size: 2rem;
-    color: var(--color-secondary);
-    line-height: 0.6;
-    box-shadow: 0px 2px 10px 0 rgba(0, 0, 0, 0.3);
-    width: 20px;
-    height: 20px;
-
+    font-size: 5rem;
+    color: var(--color-subtitle);
+    line-height: -0.4;
 }
 
 .faqs__item.open .faq__icon {
@@ -1044,17 +1344,19 @@ body {
     opacity: 0;
     transition: max-height 0.4s ease, opacity 0.3s ease;
     text-align: left;
-    font-size: 1.4rem;
-    font-style: italic;
-    color: var(--color-description);
-
-
+    font-size: 2rem;
+    color: var(--color-subtitle);
+    letter-spacing: 2px;
 }
 
 .faqs__item.open .faqs__answer {
     opacity: 1;
 }
 
+.faqs__a {
+    text-decoration: underline;
+    color: var(--color-subtitle);
+}
 
 .faqs__display {
     display: flex;
@@ -1065,10 +1367,6 @@ body {
 }
 
 
-.faqs__qtext {
-    font-weight: 600;
-    font-size: 1.2rem;
-}
 
 @keyframes fadeIn {
     from {
@@ -1080,4 +1378,34 @@ body {
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+/*FOOTER*/
+.layout__footer {
+    color: var(--color-subtitle);
+}
+
+.footer__div {
+    position: relative;
+    background-color: var(--color-subtitle);
+    color: var(--color-primary);
+    padding-bottom: 15rem;
+    margin-bottom: 0rem;
+    overflow: hidden;
+}
+
+.footer-img1 {
+    width: 12rem;
+    height: auto;
+    margin-top: 5rem;
+}
+
+.footer-img2 {
+    position: absolute;
+    width: 500px;
+    height: auto;
+    bottom: 0;
+    right: 2%;
+    transform: rotate(17deg);
+    z-index: 0;
 }

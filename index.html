@@ -23,7 +23,10 @@
     <script src="./assets/js/letter-scroll.js" defer></script>
     <script src="./assets/js/faltan.js" defer></script>
     <script src="./assets/js/countdown.js" defer></script>
+    <script src="./assets/js/fade-in-schedule.js" defer></script>
+    <script src="./assets/js/fade-in-img.js" defer></script>
     <script src="./assets/js/married-text.js" defer></script>
+    <script src="./assets/js/copy-bank.js" defer></script>
     <script src="./assets/js/faqs.js" defer></script>
     <!-- Título único y descriptivo -->
     <title>Arianeth & Javier | 15.11.25 </title>
@@ -85,22 +88,19 @@
                         <a href="#home" class="menu-mobile__title">Inicio</a>
                     </li>
                     <li class="menu-mobile__item">
-                        <a href="#story" class="menu-mobile__title">Nuestra Historia</a>
+                        <a href="#married" class="menu-mobile__title">Nuestra Historia</a>
                     </li>
                     <li class="menu-mobile__item">
-                        <a href="#services" class="menu-mobile__title">
+                        <a href="#schedule" class="menu-mobile__title">
                             Detalles
                             <i class="fa-solid fa-chevron-down menu-mobile__icon"></i>
                         </a>
                         <ul class="menu-mobile__submenu">
                             <li class="submenu-mobile__item">
-                                <a href="#" class="submenu-mobile__title">Cardiologia</a>
+                                <a href="#schedule" class="submenu-mobile__title">Itinerario</a>
                             </li>
                             <li class="submenu-mobile__item">
-                                <a href="#" class="submenu-mobile__title">Neurologia</a>
-                            </li>
-                            <li class="submenu-mobile__item">
-                                <a href="#" class="submenu-mobile__title">Pediatria</a>
+                                <a href="#bank" class="submenu-mobile__title">Donaciones</a>
                             </li>
 
 
@@ -157,19 +157,16 @@
                             <a href="#home" class="nav__title">Inicio</a>
                         </li>
                         <li class="nav__item">
-                            <a href="#banner" class="nav__title">Nuestra Historia</a>
+                            <a href="#married" class="nav__title">Nuestra Historia</a>
                         </li>
                         <li class="nav__item">
                             <a href="#services" class="nav__title">Detalles</a>
                             <ul class="nav__submenu">
                                 <li class="submenu__item">
-                                    <a href="#" class="submenu__title">Cardiologia</a>
+                                    <a href="#schedule" class="submenu__title">Itinerario</a>
                                 </li>
                                 <li class="submenu__item">
-                                    <a href="#" class="submenu__title">Neurologia</a>
-                                </li>
-                                <li class="submenu__item">
-                                    <a href="#" class="submenu__title">Pediatria</a>
+                                    <a href="#bank" class="submenu__title">Donaciones</a>
                                 </li>
                             </ul>
                         </li>
@@ -196,7 +193,7 @@
                     <source src="./assets/img/AJ/video.mp4" type="video/mp4">
                     Tu navegador no soporta video.
                 </video>
-                <a href="#" class="home__button">DESCUBRE LOS DETALLES</a>
+                <a href="#schedule" class="home__button">DESCUBRE LOS DETALLES</a>
             </div>
             <div class="home__display">
                 <p class="home__phrase1">De la amistad <span class="home__break">más sincera,</span> </p>
@@ -266,88 +263,127 @@
                 Queremos compartir con ustedes <span class="home__break">una noche que recordaremos
                     siempre:</span> elegante, íntima y llena de momentos inolvidables.
             </p>
-            <img class="married__earings" src="./assets/img/AJ/earings.png" alt="earings">
+            <img class="married__earings fade-delay-1" src="./assets/img/AJ/earings.png" alt="earings">
         </section>
-        <!--STORY-->
-        <section id="story" class="layout__story">
+        <!--SCHEDULE-->
+        <section id="schedule" class="layout__schedule">
+            <div class="married__title">
+                <p class="married__text fade-up fade-delay-1 schedule__title">Nuestro itinerario:</p>
+            </div>
+            <div class="schedule__display">
+                <div id="iglesia" class="schedule__item">
+                    <p class="schedule__hour">7:00 PM</p>
 
+                    <div class="schedule__img-wrap">
+                        <img class="schedule__img schedule__img1" src="./assets/img/AJ/schedule-iglesia.png"
+                            alt="Parroquia">
+                    </div>
+
+                    <p class="schedule__subtitle">Parroquia de los Ángeles.<br><br></p>
+                    <p class="schedule__text">Av. Leonardo Zuloaga 98,<br>Los Ángeles, 27140 Torreón, Coah.</p>
+                    <a href="https://maps.app.goo.gl/QNdCgFRJ4cSuMdf6A" class="schedule__button">CÓMO LLEGAR</a>
+                </div>
+
+                <div id="fiesta" class="schedule__item">
+                    <p class="schedule__hour">9:00 PM</p>
+
+                    <div class="schedule__img-wrap">
+                        <img class="schedule__img schedule__img2" src="./assets/img/AJ/schedule-fiesta.png"
+                            alt="Hacienda">
+                    </div>
+
+                    <p class="schedule__subtitle">Hacienda Mi Ranchito,<br>salón Las Ventanas.</p>
+                    <p class="schedule__text">Carretera Durango-Mazatlán Km.242<br>Ejido Los Ángeles, 35181 Lerdo, Dgo
+                    </p>
+                    <a href="https://maps.app.goo.gl/BTa2sycjMd6k7eXy9" class="schedule__button">CÓMO LLEGAR</a>
+                </div>
+
+
+            </div>
         </section>
-        <!--Contact-->
-        <section id="contact" class="layout__contact">
+        <!--BANK-->
+        <section id="bank" class="layout__bank">
+            <div class="married__title">
+                <p class="married__text fade-up fade-delay-1 bank__title">
+                    Un detalle que vivirá <br>
+                    en nuestro <span class="span__italic">comienzo.</span>
+                </p>
+            </div>
 
+            <div class="bank__img-wrap" id="bank-copy">
+                <img class="bank__img fade-in-on-scroll" src="./assets/img/AJ/bank-info.png" alt="bank-info">
+                <span class="copy-icon" title="Copiar" ></span>
+                <span class="copy-message">Número copiado</span>
+            </div>
+
+            <div class="married__title">
+                <p class="married__text fade-up fade-delay-1 bank__subtitle">
+                    Más que un regalo, lo que<br>
+                    realmente celebramos es<br>
+                    <span class="span__italic">compartir este momento contigo.</span>
+                </p>
+            </div>
         </section>
         <!--FAQS-->
         <section id="faqs" class="layout__faqs">
-            <div class="display__title">
-                <div class="subtitle__container">
-                    <p class="subtitle__text">Respuestas a sus preguntas
-                    </p>
-                    <img class="married__detail" src="./assets/img/AJ/detailAJ.png" alt="detailmarried">
-                </div>
-                <div class="subtitle__subcontainer">
-                    <p class="subtitle__subtext">Obtén información rápida y clara sobre nuestros servicios, citas,
-                        soporte y más
-                    </p>
-                </div>
+            <div class="married__title">
+                <p class="married__text fade-up fade-delay-1 faqs__title">Información útil:</p>
             </div>
 
-            <div class="faqs__container">
+            <img class="faqs__img" src="./assets/img/AJ/tarjeta monograma.png" alt="tarjeta">
+            <div class="faqs__container fade-in-opacity">
                 <div class="faqs__item">
                     <div class="faqs__question">
-                        <span>¿Cómo agendo una cita?</span>
+                        <span>¿Puedo llevar niños a la boda?</span>
                         <span class="faq__icon">+</span>
                     </div>
                     <div class="faqs__answer">
-                        <p>Puedes agendar desde nuestro website o hacer una llamada para asistencia inmediata</p>
+                        <p>Queremos que este día se viva como una experiencia íntima y especial, tanto para nosotros<br>
+                            como para nuestros invitados. Por ello, hemos decidido celebrar la boda como un evento
+                            <span class="span__bold">solo para adultos.</span><br>
+                            Agradecemos profundamente su comprensión y cariño al respetar este deseo, que nos<br>
+                            permitirá crear un ambiente tranquilo, elegante y lleno de detalles pensados para ustedes.
+                        </p>
                     </div>
                 </div>
                 <div class="faqs__item">
                     <div class="faqs__question">
-                        <span>¿Aceptan pacientes sin cita?</span>
+                        <span>¿Habrá mesa de regalos?</span>
                         <span class="faq__icon">+</span>
                     </div>
                     <div class="faqs__answer">
-                        <p>Claro que si, sin mayor problema, nuestro equipo de trabajo esta preparado 24/7 para
-                            atenderte</p>
+                        <p>El mejor regalo para nosotros es contar con tu presencia en este día tan importante.
+                            <br>Si deseas acompañarnos con un detalle adicional, hemos decidido no tener mesa de regalos
+                            <br>tradicional. En su lugar, agradeceremos cualquier donativo que deseen hacer para nuestro
+                            <br>nuevo hogar, lo cual nos ayudará a comenzar este capítulo con mayor ilusión y gratitud.
+                            <br><a href="#bank-copy" class="bank__info">Información</a>
+                        </p>
                     </div>
                 </div>
                 <div class="faqs__item">
                     <div class="faqs__question">
-                        <span>¿Qué debo llevar a mi primer consulta?</span>
+                        <span>¿Dónde será la ceremonia y la recepción?</span>
                         <span class="faq__icon">+</span>
                     </div>
                     <div class="faqs__answer">
-                        Una Identificacion oficial, cualquier record medico, y una lista de la medicinas que este
-                        tomando en el momento.
+                        Ceremonia religiosa: Parroquia de los Ángeles · 7:00 PM
+                        <br><a class="faqs__a" href="https://maps.app.goo.gl/QNdCgFRJ4cSuMdf6A">Ver ubicación en Google
+                            Maps <i class="fa-solid fa-arrow-up-right-from-square faqs__arrow"></i></a>
+                        <br>Recepción: Hacienda Mi Ranchito, Salón Las Ventanas · 9:00 PM
+                        <br><a class="faqs__a" href="https://maps.app.goo.gl/BTa2sycjMd6k7eXy9">Ver ubicación en Google
+                            Maps <i class="fa-solid fa-arrow-up-right-from-square faqs__arrow"></i></a>
+
                     </div>
                 </div>
                 <div class="faqs__item">
                     <div class="faqs__question">
-                        <span>¿Cómo agendo una cita?</span>
+                        <span>¿Hay algún código de vestimenta?</span>
                         <span class="faq__icon">+</span>
                     </div>
                     <div class="faqs__answer">
-                        <p>Puedes agendar desde nuestro website o hacer una llamada para asistencia inmediata</p>
-                    </div>
-                </div>
-                <div class="faqs__item">
-                    <div class="faqs__question">
-                        <span>¿Aceptan pacientes sin cita?</span>
-                        <span class="faq__icon">+</span>
-                    </div>
-                    <div class="faqs__answer">
-                        <p>Claro que si, sin mayor problema, nuestro equipo de trabajo esta preparado 24/7 para
-                            atenderte</p>
-                    </div>
-                </div>
-                <div class="faqs__item">
-                    <div class="faqs__question">
-                        <span>¿Qué debo llevar a mi primer consulta?</span>
-                        <span class="faq__icon">+</span>
-                    </div>
-                    <div class="faqs__answer">
-                        Una Identificacion oficial, cualquier record medico, y una lista de la medicinas que este
-                        tomando en el momento.
+                        <p>Nos gustaría que todos nuestros invitados se vistan de manera formal y elegante. Para las
+                            damas de honor hemos elegido el tono Navy Blue, y para los demás invitados agradecemos
+                            elegir colores y estilos acorde a la ocasión.</p>
                     </div>
                 </div>
             </div>
@@ -355,9 +391,20 @@
         </section>
         <!--PIE DE PAGINA-->
         <footer id="footer" class="layout__footer">
-            <div class="footer__container">
-            </div>
+            <div class="married__title footer__div">
+                <p class="married__text fade-up fade-delay-1 bank__subtitle">
+                    Gracias por acompañarnos en este camino. <br>
+                    Su presencia es el regalo más valioso que<br>
+                    llevaremos con nosotros, hoy y siempre.</p>
+                <p class="married__text fade-up fade-delay-1 bank__text">
+                    - Atentamente:
+                </p>
+                <p class="married__text fade-up fade-delay-1 bank__subtitle">
+                    ARIANETH & JAVIER</p>
+                <img class="footer-img1 fade-in-on-scroll" src="./assets/img/AJ/sello AJ-01.png" alt="image-footer">
+                <img class="footer-img2 fade-in-on-scroll" src="./assets/img/AJ/rama-01.png" alt="image-footer">
 
+            </div>
         </footer>
     </div>
 </body>

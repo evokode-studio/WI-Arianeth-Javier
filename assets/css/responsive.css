@@ -16,10 +16,10 @@
 
 }
 
-@media (min-width:1199px) and (max-width:1400px) {}
-
-
 @media (max-width:1600px) {
+  :root {
+    --schedule-img-min: 500px;
+  }
 
   .home__display {
     font-size: 4rem;
@@ -43,6 +43,51 @@
     height: 150px;
   }
 
+  .schedule__img1 {
+    height: 500px;
+  }
+
+  .schedule__img2 {
+    height: 470px;
+  }
+
+  .faqs__img {
+    left: 29vw;
+    top: 80vh;
+    width: 40vw;
+  }
+
+  .faqs__question {
+    font-size: 3rem;
+  }
+
+  .faq__icon {
+    font-size: 4rem;
+  }
+
+  .faqs__answer {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+  }
+
+  .faqs__container {
+    left: 60vw;
+    top: 120vh;
+    padding: 8rem;
+    width: 60vw;
+  }
+
+  .layout__faqs {
+    height: 200vh;
+  }
+
+  .footer__div {
+    padding-bottom: 10rem;
+  }
+
+  .footer-img2 {
+    width: 450px;
+  }
 }
 
 @media(max-width: 1500px) {
@@ -53,6 +98,17 @@
 
   .home__detail-right {
     width: 500px;
+  }
+
+  .copy-icon {
+    width: 20px;
+    height: 30px;
+  }
+}
+
+@media(max-width: 1400px) {
+  .bank__subtitle {
+    font-size: 6rem;
   }
 }
 
@@ -99,6 +155,84 @@
     width: 80rem;
     margin: 8rem 0rem;
   }
+
+  .schedule__hour {
+    font-size: 4rem;
+    letter-spacing: 3px;
+  }
+
+  .schedule__subtitle {
+    font-size: 3.5rem;
+    line-height: 1;
+  }
+
+  .schedule__text {
+    font-size: 2rem;
+    line-height: 1;
+    padding: 0 1rem;
+    margin-top: 1rem;
+    letter-spacing: 2px;
+  }
+
+  .schedule__button {
+    font-size: 1.8rem;
+    padding: 1rem 3rem;
+    margin-top: 4rem;
+  }
+
+  .subtitle__text {
+    font-size: 6rem;
+  }
+
+
+
+  .faqs__img {
+    left: 29vw;
+    top: 65vh;
+    width: 35vw;
+  }
+
+  .faqs__question {
+    font-size: 2.4rem;
+  }
+
+  .faqs__container {
+    left: 60vw;
+    top: 90vh;
+    padding: 2rem 5rem;
+    width: 61vw;
+  }
+
+  .faq__icon {
+    font-size: 3rem;
+  }
+
+  .layout__faqs {
+    height: 150vh;
+  }
+
+  .bank__subtitle {
+    font-size: 6rem;
+  }
+
+  .bank__text {
+    font-size: 4rem;
+    margin-top: 4rem;
+  }
+
+  .footer__div {
+    padding-bottom: 6rem;
+  }
+
+  .footer-img1 {
+    width: 9rem;
+    height: auto;
+    margin-top: 3rem;
+  }
+
+  .footer-img2 {
+    width: 320px;
+  }
 }
 
 @media(max-width: 1200px) {
@@ -127,6 +261,14 @@
     width: 400px;
   }
 
+  .copy-icon {
+    width: 15px;
+    height: 22px;
+  }
+
+  .bank__subtitle {
+    font-size: 5.5rem;
+  }
 }
 
 @media(max-width: 1100px) {
@@ -163,9 +305,34 @@
     width: 60px;
     height: auto;
   }
+
+  .bank__img {
+    max-width: 60%;
+  }
+
+  .copy-icon {
+    right: 33%;
+  }
+
+  .bank__subtitle {
+    font-size: 5rem;
+  }
+
+  .bank__text {
+    font-size: 3rem;
+    margin-top: 3rem;
+  }
+
+  .footer-img2 {
+    width: 280px;
+  }
 }
 
 @media(max-width: 1000px) {
+  :root {
+    --schedule-img-min: 350px;
+  }
+
   .navbar__mobile-btn {
     display: block;
   }
@@ -233,7 +400,7 @@
   }
 
   .married__title {
-    margin-bottom: 2rem;
+    margin-bottom: 0rem;
   }
 
   .married__calendar {
@@ -247,6 +414,7 @@
     font-size: 5rem;
     letter-spacing: 2px;
     margin-top: 5rem;
+    margin-bottom: 2rem;
   }
 
   .married__detail {
@@ -268,6 +436,61 @@
     bottom: 90%;
     width: 4rem;
   }
+
+  .schedule__display {
+    margin-top: 10rem;
+    margin-bottom: 0rem;
+  }
+
+  .schedule__img1 {
+    height: 400px;
+  }
+
+  .schedule__img2 {
+    height: 390px;
+  }
+
+  .schedule__subtitle {
+    font-size: 3rem;
+  }
+
+  .schedule__text {
+    font-size: 1.5rem;
+  }
+
+  .schedule__button {
+    font-size: 1.4rem;
+    padding: 0.8rem 2rem;
+    margin-top: 3rem;
+  }
+
+  .bank__subtitle {
+    font-size: 4rem;
+  }
+
+  .faqs__img {
+    left: 50vw;
+    top: 60vh;
+    width: 40vw;
+  }
+
+  .faqs__container {
+    left: 50vw;
+    top: 90vh;
+    padding: 2rem 5rem;
+    width: 85vw;
+  }
+
+  .bank__subtitle {
+    font-size: 4rem;
+    margin-bottom: 2rem;
+  }
+
+  .bank__text {
+    font-size: 2.8rem;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+  }
 }
 
 @media(max-width: 900px) {
@@ -284,6 +507,44 @@
     font-size: 1.8rem;
   }
 
+  .layout__schedule {
+    padding: 2rem 2rem;
+  }
+
+  .schedule__display {
+    grid-template-columns: 1fr;
+    gap: 10rem;
+    margin-top: 3rem;
+    margin-bottom: 6rem;
+  }
+
+  .schedule__item {
+    --schedule-img-height: clamp(200px, 65vh, 560px);
+  }
+
+  .schedule__subtitle {
+    font-size: 3rem;
+    min-height: calc(2 * 1.8rem);
+  }
+
+  .schedule__hour {
+    font-size: 3.5rem;
+  }
+
+  .schedule__text {
+    font-size: 1.8rem;
+  }
+
+  .schedule__button {
+    font-size: 2rem;
+    padding: .8rem 1.6rem;
+  }
+
+  .footer-img1 {
+    width: 7rem;
+    height: auto;
+    margin-top: 0rem;
+  }
 }
 
 @media(max-width: 800px) {
@@ -326,6 +587,75 @@
     top: -40px;
     width: 90px;
     height: 90px;
+  }
+
+  .schedule__item {
+    --schedule-img-height: clamp(200px, 70vh, 560px);
+  }
+
+  .schedule__text {
+    margin-top: 0rem;
+  }
+
+  .schedule__button {
+    margin-top: 1rem;
+  }
+
+  .bank__subtitle {
+    font-size: 3rem;
+  }
+
+  .bank__img {
+    max-width: 70%;
+  }
+
+  .copy-icon {
+    right: 30%;
+  }
+
+  .faqs__img {
+    top: 50vh;
+    width: 50vw;
+  }
+
+  .faqs__item {
+    padding: 1.5rem 0rem;
+  }
+
+  .faqs__question {
+    font-size: 2.1rem;
+  }
+
+  .faq__icon {
+    font-size: 2.8rem;
+  }
+
+  .faqs__answer {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+  }
+
+  .faqs__container {
+    top: 78vh;
+  }
+
+  .bank__subtitle {
+    margin-bottom: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .bank__text {
+    font-size: 2.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .footer__div {
+    padding-top: 2rem;
+  }
+
+  .footer-img2 {
+    width: 220px;
   }
 }
 
@@ -388,6 +718,68 @@
   .married__earings {
     width: 9rem;
     border-radius: 7px;
+  }
+
+  .schedule__item {
+    --schedule-img-height: clamp(200px, 70vh, 560px);
+  }
+
+  .bank__title {
+    margin-bottom: 2rem;
+  }
+
+  .bank__subtitle {
+    font-size: 2.5rem;
+  }
+
+  .faqs__question {
+    font-size: 2rem;
+  }
+
+  .faqs__answer {
+    font-size: 1.1rem;
+    letter-spacing: 0px;
+    line-height: 1.5;
+  }
+
+  .faqs__img {
+    top: 40vh;
+  }
+
+  .faqs__container {
+    top: 65vh;
+    padding: 1rem 3rem;
+    width: 85vw;
+  }
+
+  .layout__faqs {
+    height: 100vh;
+
+  }
+
+  .bank__subtitle {
+    margin-bottom: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .bank__text {
+    font-size: 2rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .footer__div {
+    padding-bottom: 3rem;
+  }
+
+  .footer-img1 {
+    width: 5rem;
+    height: auto;
+    margin-top: 0rem;
+  }
+
+  .footer-img2 {
+    width: 150px;
   }
 }
 
@@ -481,6 +873,20 @@
     width: 50px;
     height: auto;
   }
+
+  .bank__img {
+    max-width: 80%;
+  }
+
+  .copy-icon {
+    width: 13px;
+    right: 27%;
+  }
+
+  .faqs__question {
+    font-size: 1.8rem;
+  }
+
 }
 
 @media(max-width: 550px) {
@@ -538,6 +944,24 @@
     width: 25rem;
   }
 
+  .faqs__question {
+    font-size: 1.5rem;
+  }
+.faqs__answer{
+  max-height: auto;
+}
+  .bank__subtitle {
+    font-size: 2.3rem;
+  }
+
+  .footer-img2 {
+    right: -5%;
+  }
+
+  .footer-img1 {
+    width: 4rem;
+    margin-top: -1rem;
+  }
 }
 
 @media(max-width: 500px) {
@@ -553,6 +977,37 @@
     width: 6rem;
     border-radius: 7px;
   }
+
+  .bank__subtitle {
+    font-size: 1.8rem;
+  }
+
+  .copy-icon {
+    width: 11px;
+    right: 27%;
+  }
+
+  .faqs__img {
+    width: 55vw;
+  }
+
+  .faqs__container {
+    top: 65vh;
+    padding: 1rem 1.8rem;
+    width: 95vw;
+  }
+
+  .faqs__question {
+    font-size: 1.4rem;
+  }
+
+  .faqs__answer {
+    font-size: 1rem;
+  }
+
+  .faq__icon {
+    font-size: 2.4rem;
+  }
 }
 
 @media(max-width: 400px) {
@@ -564,6 +1019,42 @@
     font-size: 1.2rem;
     letter-spacing: 1px;
   }
+
+  .schedule__text {
+    font-size: 1.4rem;
+  }
+
+  .schedule__button {
+    font-size: 1.6rem;
+    padding: .5rem 1.2rem;
+  }
+
+  .schedule__img2 {
+    height: 370px;
+  }
+
+  .schedule__img1 {
+    height: 380px;
+  }
+
+  .bank__subtitle {
+    font-size: 1.4rem;
+  }
+
+  .footer-img2 {
+    width: 120px;
+  }
+      .faqs__question {
+        font-size: 1.3rem;
+    }
+        .faqs__container {
+        top: 65vh;
+        padding: 1rem 1.5rem;
+        width: 95vw;
+    }
+    .faq__icon{
+      font-size: 1.8rem;
+    }
 }
 
 /*NAVEGACION RESPONSIVE*/
