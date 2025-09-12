@@ -28,6 +28,8 @@
     <script src="./assets/js/married-text.js" defer></script>
     <script src="./assets/js/copy-bank.js" defer></script>
     <script src="./assets/js/faqs.js" defer></script>
+    <script src="./assets/js/btn-vows.js" defer></script>
+    <script src="./assets/js/btn-wha.js" defer></script>
     <!-- Título único y descriptivo -->
     <title>Arianeth & Javier | 15.11.25 </title>
 
@@ -36,9 +38,23 @@
     <!-- Autor -->
     <meta name="author" content="Evokode-Studio">
 
-    <!-- Enlace al favicon -->
-    <link rel="icon" href="./assets/img/AJ/monograma-05.png" type="image/x-icon">
+    <!-- Enlace al favicon 
+    <link rel="icon" href="./assets/img/AJ/monograma-06.png" type="image/x-icon">-->
 
+    <!-- Favicon estándar -->
+    <link rel="icon" type="image/png" href="./assets/img/AJ/monograma-06.png?v=2">
+
+    <!-- Favicon para navegadores antiguos (IE) -->
+    <link rel="shortcut icon" href="./assets/img/AJ/monograma-06.png?v=2" type="image/x-icon">
+
+    <!-- Favicon para iOS (Safari en iPhone/iPad) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/img/AJ/monograma-06.png?v=2">
+
+    <!-- Favicon para Android/Chrome -->
+    <link rel="icon" sizes="192x192" href="./assets/img/AJ/monograma-06.png?v=2">
+
+    <!-- Favicon para Microsoft (Windows 10/11 tiles) -->
+    <meta name="msapplication-TileImage" content="./assets/img/AJ/monograma-06.png?v=2">
     <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
     <meta property="og:title" content="Arianeth & Javier | 15.11.25">
     <meta property="og:description" content="De la amistad más sincera, nació nuestro para siempre.">
@@ -113,14 +129,12 @@
             </nav>
             </nav>
         </div>
-        <div class="menu-mobile__bottom">
+        <div class="menu-mobile__bottom btn-wha">
             <div class="menu-mobile__div">
-                <a href="#" class="menu-mobile-icon"><i class="fa-brands fa-whatsapp menu-mobile-i"></i></a>
-                <a href="#" class="menu-mobile-icon"><i class="fa-brands fa-facebook menu-mobile-i"></i></a>
-                <a href="#" class="menu-mobile-icon"><i class="fa-brands fa-instagram menu-mobile-i"></i></a>
+                <a href="#" class="menu-mobile-icon btn-wha"><i class="fa-brands fa-whatsapp menu-mobile-i"></i></a>
             </div>
-            <div class="menu-mobile__item-contact">
-                <a href="#contact" class="menu-mobile__title-contact">Contacto</a>
+            <div class="menu-mobile__item-contact ">
+                <a href="#contact" class="menu-mobile__title-contact ">Contacto</a>
             </div>
         </div>
     </div>
@@ -130,6 +144,12 @@
     <div class="logo__aj">
         <img class="logo__aj__img" src="./assets/img/AJ/monograma-07.png" alt="monograma-07">
     </div>
+    <!-- Logo Vows and Lovers -->
+    <div class="logo__vyl">
+        <p class="vyl__text">Made by</p>
+        <img class="vyl__img" src="./assets/img/AJ/VYL-logo.png" alt="logoVYL">
+    </div>
+
     <!--LAYOUT PRINCIPAL-->
     <div class="layout">
         <!--MENU-->
@@ -174,7 +194,7 @@
                             <a href="#faqs" class="nav__title">Información Útil</a>
                         </li>
                         <li class="nav__item-contact">
-                            <a href="#contact" class="nav__title-contact">Contacto</a>
+                            <a href="#contact" class="nav__title-contact btn-wha">Contacto</a>
                         </li>
                     </ul>
                 </nav>
@@ -259,9 +279,9 @@
             </div>
             <p class="married__description fade-up fade-delay-3">
                 Muy pronto celebraremos el inicio de nuestra vida juntos,<br>
-                    rodeados de quienes han sido parte de nuestra historia.<br>
+                rodeados de quienes han sido parte de nuestra historia.<br>
                 Queremos compartir con ustedes una noche que recordaremos <br>
-                    siempre: elegante, íntima y llena de momentos inolvidables. <br>
+                siempre: elegante, íntima y llena de momentos inolvidables. <br>
             </p>
             <img class="married__earings fade-delay-1" src="./assets/img/AJ/earings.png" alt="earings">
         </section>
@@ -312,7 +332,7 @@
 
             <div class="bank__img-wrap" id="bank-copy">
                 <img class="bank__img fade-in-on-scroll" src="./assets/img/AJ/bank-info.png" alt="bank-info">
-                <span class="copy-icon" title="Copiar" ></span>
+                <span class="copy-icon" title="Copiar"></span>
                 <span class="copy-message">Número copiado</span>
             </div>
 
@@ -338,11 +358,15 @@
                         <span class="faq__icon">+</span>
                     </div>
                     <div class="faqs__answer">
-                        <p>Queremos que este día se viva como una experiencia<span class="faqs__break"> íntima y especial, tanto para nosotros</span><span class="short-break"></span>
-                            como para nuestros invitados. Por ello,<span class="faqs__break"> hemos decidido celebrar la boda como un evento</span><span class="short-break"></span>
+                        <p>Queremos que este día se viva como una experiencia<span class="faqs__break"> íntima y
+                                especial, tanto para nosotros</span><span class="short-break"></span>
+                            como para nuestros invitados. Por ello,<span class="faqs__break"> hemos decidido celebrar la
+                                boda como un evento</span><span class="short-break"></span>
                             <span class="span__bold">solo para adultos.</span><span class="short-break"></span>
-                            Agradecemos profundamente su comprensión y cariño <span class="faqs__break">al respetar este deseo, que nos</span><span class="short-break"></span>
-                            permitirá crear un ambiente tranquilo, <span class="faqs__break">elegante y lleno de detalles pensados para ustedes.</span>
+                            Agradecemos profundamente su comprensión y cariño <span class="faqs__break">al respetar este
+                                deseo, que nos</span><span class="short-break"></span>
+                            permitirá crear un ambiente tranquilo, <span class="faqs__break">elegante y lleno de
+                                detalles pensados para ustedes.</span>
                         </p>
                     </div>
                 </div>
@@ -352,10 +376,14 @@
                         <span class="faq__icon">+</span>
                     </div>
                     <div class="faqs__answer">
-                        <p>El mejor regalo para nosotros es contar con <span class="faqs__break">tu presencia en este día tan importante.</span><span class="short-break"></span>
-                            Si deseas acompañarnos con un detalle adicional, <span class="faqs__break">hemos decidido no tener mesa de regalos tradicional.</span><span class="short-break"></span>
-                            En su lugar, agradeceremos cualquier <span class="faqs__break"> donativo que deseen hacer para nuestro</span><span class="short-break"></span>
-                            nuevo hogar, lo cual nos ayudará a comenzar <span class="faqs__break">este capítulo con mayor ilusión y gratitud.</span><span class="short-break"></span>
+                        <p>El mejor regalo para nosotros es contar con <span class="faqs__break">tu presencia en este
+                                día tan importante.</span><span class="short-break"></span>
+                            Si deseas acompañarnos con un detalle adicional, <span class="faqs__break">hemos decidido no
+                                tener mesa de regalos tradicional.</span><span class="short-break"></span>
+                            En su lugar, agradeceremos cualquier <span class="faqs__break"> donativo que deseen hacer
+                                para nuestro</span><span class="short-break"></span>
+                            nuevo hogar, lo cual nos ayudará a comenzar <span class="faqs__break">este capítulo con
+                                mayor ilusión y gratitud.</span><span class="short-break"></span>
                             <a href="#bank-copy" class="bank__info">Información</a>
                         </p>
                     </div>
@@ -366,12 +394,16 @@
                         <span class="faq__icon">+</span>
                     </div>
                     <div class="faqs__answer">
-                        Ceremonia religiosa:<span class="faqs__break"> Parroquia de los Ángeles · 7:00 PM</span><span class="short-break"></span>
+                        Ceremonia religiosa:<span class="faqs__break"> Parroquia de los Ángeles · 7:00 PM</span><span
+                            class="short-break"></span>
                         <a class="faqs__a" href="https://maps.app.goo.gl/QNdCgFRJ4cSuMdf6A">Ver ubicación en Google
-                            Maps <i class="fa-solid fa-arrow-up-right-from-square faqs__arrow"></i></a><span class="short-break"></span>
-                        Recepción:<span class="faqs__break"> Hacienda Mi Ranchito, <span class="deal-break"></span>Salón Las Ventanas · 9:00 PM</span><span class="short-break"></span>
+                            Maps <i class="fa-solid fa-arrow-up-right-from-square faqs__arrow"></i></a><span
+                            class="short-break"></span>
+                        Recepción:<span class="faqs__break"> Hacienda Mi Ranchito, <span class="deal-break"></span>Salón
+                            Las Ventanas · 9:00 PM</span><span class="short-break"></span>
                         <a class="faqs__a" href="https://maps.app.goo.gl/BTa2sycjMd6k7eXy9">Ver ubicación en Google
-                            Maps <i class="fa-solid fa-arrow-up-right-from-square faqs__arrow"></i></a><span class="short-break"></span>
+                            Maps <i class="fa-solid fa-arrow-up-right-from-square faqs__arrow"></i></a><span
+                            class="short-break"></span>
 
                     </div>
                 </div>
@@ -381,9 +413,12 @@
                         <span class="faq__icon">+</span>
                     </div>
                     <div class="faqs__answer">
-                        <p>Nos gustaría que todos nuestros invitados <span class="faqs__break">se vistan de manera formal y elegante.</span><span class="short-break"></span>
-                            Para las damas de honor hemos elegido <span class="faqs__break">el tono Navy Blue, y para los demás</span><span class="short-break"></span>
-                            invitados agradecemos elegir colores <span class="faqs__break">y estilos acorde a la ocasión.</span></p>
+                        <p>Nos gustaría que todos nuestros invitados <span class="faqs__break">se vistan de manera
+                                formal y elegante.</span><span class="short-break"></span>
+                            Para las damas de honor hemos elegido <span class="faqs__break">el tono Navy Blue, y para
+                                los demás</span><span class="short-break"></span>
+                            invitados agradecemos elegir colores <span class="faqs__break">y estilos acorde a la
+                                ocasión.</span></p>
                     </div>
                 </div>
             </div>

@@ -125,7 +125,7 @@ body {
     visibility: visible;
     opacity: 1;
     left: 0;
-    z-index: 1000;
+    z-index: 10001;
 
 }
 
@@ -430,12 +430,45 @@ body {
     bottom: 1rem;
     right: 1rem;
     z-index: 10000;
+    display: flex;
+    flex-direction: row;
 }
 
 .logo__aj__img {
     width: 70px;
     height: auto;
 }
+
+.logo__vyl {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 10000;
+
+  display: flex;        /* activa flexbox */
+  align-items: center;  /* centra verticalmente texto e imagen */
+  gap: 0.5rem;          /* espacio entre texto e imagen */
+  cursor: pointer;
+  user-select: none;
+}
+
+.vyl__text {
+  margin: 0;            /* quita el margen por defecto de <p> */
+  font-size: 12px;
+  color:var(--color-secondary);          /* o el color que necesites */
+  font-weight: 100;
+}
+.vyl__img{
+    width: 70px;
+    height: auto;
+    filter: invert(1);
+}
+.vyl__text,
+.vyl__img {
+  display: inline-block;
+  vertical-align: middle;
+}
+
 
 /* Sombra difusa en el centro */
 .sobre-shadow {
@@ -1238,7 +1271,7 @@ body {
     right: 36%;
     width: 27px;
     height: 40px;
-    background: url('https://cdn-icons-png.flaticon.com/512/1828/1828911.png') no-repeat center center;
+    background: url('https://cdn-icons-png.flaticon.com/512/5552/5552574.png') no-repeat center center;
     background-size: contain;
     pointer-events: none;
     transition: transform 0.2s ease;

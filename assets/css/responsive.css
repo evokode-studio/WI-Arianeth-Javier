@@ -878,7 +878,14 @@
     width: 13px;
     right: 25%;
   }
-
+.vyl__text {       
+  font-size: 10px;
+}
+.vyl__img{
+    width: 55px;
+    height: auto;
+    filter: invert(1);
+}
 }
 
 @media(max-width: 550px) {
