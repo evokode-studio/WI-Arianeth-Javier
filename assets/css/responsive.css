@@ -9,11 +9,30 @@
   --color-detail: #71836b;
 }
 
+
 @media (min-width:1600px) {
   .layout {
     min-width: 1600px;
   }
 
+}
+
+@media (max-width:1900px) {
+  .faqs__container {
+    padding: 12rem;
+  }
+}
+
+@media (max-width:1800px) {
+  .faqs__container {
+    padding: 9rem;
+  }
+}
+
+@media (max-width:1800px) {
+  .faqs__container {
+    padding: 6rem;
+  }
 }
 
 @media (max-width:1600px) {
@@ -57,26 +76,6 @@
     width: 40vw;
   }
 
-  .faqs__question {
-    font-size: 3rem;
-  }
-
-  .faq__icon {
-    font-size: 4rem;
-  }
-
-  .faqs__answer {
-    font-size: 1.4rem;
-    letter-spacing: 1px;
-  }
-
-  .faqs__container {
-    left: 60vw;
-    top: 120vh;
-    padding: 8rem;
-    width: 60vw;
-  }
-
   .layout__faqs {
     height: 200vh;
   }
@@ -87,6 +86,16 @@
 
   .footer-img2 {
     width: 450px;
+  }
+
+  .faqs__container {
+    padding: 10rem;
+    left: 60vw;
+    top: 130vh;
+  }
+
+  .faqs__break {
+    display: block;
   }
 }
 
@@ -152,7 +161,6 @@
   .married__description,
   .subtitle__subtext {
     font-size: 2.5rem;
-    width: 80rem;
     margin: 8rem 0rem;
   }
 
@@ -192,23 +200,27 @@
     width: 35vw;
   }
 
-  .faqs__question {
-    font-size: 2.4rem;
-  }
-
   .faqs__container {
+    padding: 10rem;
     left: 60vw;
-    top: 90vh;
-    padding: 2rem 5rem;
-    width: 61vw;
+    top: 100vh;
   }
 
-  .faq__icon {
+  .faqs__question {
     font-size: 3rem;
   }
 
+  .faqs__answer {
+    font-size: 1.8rem;
+    padding-top: 2rem;
+  }
+
   .layout__faqs {
-    height: 150vh;
+    height: 190vh;
+  }
+
+  .faq__icon {
+    line-height: 0.6;
   }
 
   .bank__subtitle {
@@ -220,9 +232,6 @@
     margin-top: 4rem;
   }
 
-  .footer__div {
-    padding-bottom: 6rem;
-  }
 
   .footer-img1 {
     width: 9rem;
@@ -307,7 +316,7 @@
   }
 
   .bank__img {
-    max-width: 60%;
+    max-width: 70%;
   }
 
   .copy-icon {
@@ -326,6 +335,13 @@
   .footer-img2 {
     width: 280px;
   }
+
+  .faqs__container {
+    padding: 6rem;
+  }
+      .copy-icon {
+        right: 31%;
+    }
 }
 
 @media(max-width: 1000px) {
@@ -411,7 +427,7 @@
 
   .married__text,
   .subtitle__text {
-    font-size: 5rem;
+    font-size: 5.5rem;
     letter-spacing: 2px;
     margin-top: 5rem;
     margin-bottom: 2rem;
@@ -424,7 +440,6 @@
   .married__description,
   .subtitle__subtext {
     font-size: 1.5rem;
-    width: 60rem;
     margin: 5rem 0rem;
   }
 
@@ -519,7 +534,7 @@
   }
 
   .schedule__item {
-    --schedule-img-height: clamp(200px, 65vh, 560px);
+    --schedule-img-height: clamp(200px, 60vh, 560px);
   }
 
   .schedule__subtitle {
@@ -532,11 +547,11 @@
   }
 
   .schedule__text {
-    font-size: 1.8rem;
+    font-size: 2rem;
   }
 
   .schedule__button {
-    font-size: 2rem;
+    font-size: 2.2rem;
     padding: .8rem 1.6rem;
   }
 
@@ -590,7 +605,7 @@
   }
 
   .schedule__item {
-    --schedule-img-height: clamp(200px, 70vh, 560px);
+    --schedule-img-height: clamp(200px, 60vh, 560px);
   }
 
   .schedule__text {
@@ -606,11 +621,11 @@
   }
 
   .bank__img {
-    max-width: 70%;
+    max-width: 85%;
   }
 
   .copy-icon {
-    right: 30%;
+    right: 27%;
   }
 
   .faqs__img {
@@ -618,25 +633,16 @@
     width: 50vw;
   }
 
-  .faqs__item {
-    padding: 1.5rem 0rem;
-  }
-
-  .faqs__question {
-    font-size: 2.1rem;
-  }
-
-  .faq__icon {
-    font-size: 2.8rem;
-  }
-
   .faqs__answer {
-    font-size: 1.2rem;
-    letter-spacing: 1px;
+    font-size: 1.6rem;
   }
 
   .faqs__container {
-    top: 78vh;
+    top: 85vh;
+  }
+
+  .faqs__question {
+    font-size: 2.8rem;
   }
 
   .bank__subtitle {
@@ -650,9 +656,6 @@
     margin-bottom: 1rem;
   }
 
-  .footer__div {
-    padding-top: 2rem;
-  }
 
   .footer-img2 {
     width: 220px;
@@ -699,7 +702,7 @@
 
   .married__text,
   .subtitle__text {
-    font-size: 3rem;
+    font-size: 4rem;
     margin-top: 3rem;
   }
 
@@ -710,7 +713,6 @@
   .married__description,
   .subtitle__subtext {
     font-size: 1.5rem;
-    width: 50rem;
     letter-spacing: 1px;
     margin: 5rem 0rem;
   }
@@ -721,7 +723,7 @@
   }
 
   .schedule__item {
-    --schedule-img-height: clamp(200px, 70vh, 560px);
+    --schedule-img-height: clamp(200px, 60vh, 560px);
   }
 
   .bank__title {
@@ -732,29 +734,28 @@
     font-size: 2.5rem;
   }
 
-  .faqs__question {
-    font-size: 2rem;
-  }
-
-  .faqs__answer {
-    font-size: 1.1rem;
-    letter-spacing: 0px;
-    line-height: 1.5;
-  }
-
   .faqs__img {
     top: 40vh;
   }
 
-  .faqs__container {
-    top: 65vh;
-    padding: 1rem 3rem;
-    width: 85vw;
+  .layout__faqs {
+    height: 150vh;
   }
 
-  .layout__faqs {
-    height: 100vh;
+  .faqs__answer {
+    font-size: 1.4rem;
+  }
 
+  .faq__icon {
+    font-size: 4rem;
+  }
+
+  .faqs__question {
+    font-size: 2.5rem;
+  }
+
+  .faqs__container {
+    top: 75vh;
   }
 
   .bank__subtitle {
@@ -766,10 +767,6 @@
     font-size: 2rem;
     margin-top: 1.5rem;
     margin-bottom: 1rem;
-  }
-
-  .footer__div {
-    padding-bottom: 3rem;
   }
 
   .footer-img1 {
@@ -801,16 +798,15 @@
     width: 4rem;
   }
 
-  .married__description,
-  .subtitle__subtext {
-    font-size: 1.2rem;
-    width: 40rem;
-    margin: 4rem 0rem;
-  }
 
   .married__earings {
     width: 8rem;
     border-radius: 7px;
+  }
+
+  .faqs__container {
+    padding: 2rem 2rem;
+    width: 90vw;
   }
 }
 
@@ -875,16 +871,12 @@
   }
 
   .bank__img {
-    max-width: 80%;
+    max-width: 90%;
   }
 
   .copy-icon {
     width: 13px;
-    right: 27%;
-  }
-
-  .faqs__question {
-    font-size: 1.8rem;
+    right: 25%;
   }
 
 }
@@ -944,14 +936,20 @@
     width: 25rem;
   }
 
-  .faqs__question {
-    font-size: 1.5rem;
-  }
-.faqs__answer{
-  max-height: auto;
-}
   .bank__subtitle {
     font-size: 2.3rem;
+  }
+
+  .layout__faqs {
+    height: 140vh;
+  }
+
+  .faqs__answer {
+    font-size: 1.2rem;
+  }
+
+  .faqs__question {
+    font-size: 2rem;
   }
 
   .footer-img2 {
@@ -968,9 +966,8 @@
 
   .married__description,
   .subtitle__subtext {
-    font-size: 1.2rem;
-    width: 35rem;
-    margin: 4rem 0rem;
+    font-size: 1.4rem;
+    margin: 3rem 0rem;
   }
 
   .married__earings {
@@ -979,34 +976,37 @@
   }
 
   .bank__subtitle {
-    font-size: 1.8rem;
+    font-size: 2rem;
   }
 
   .copy-icon {
     width: 11px;
-    right: 27%;
+    right: 25%;
   }
 
   .faqs__img {
     width: 55vw;
   }
 
+}
+
+@media(max-width: 450px) {
+  .married__description {
+    font-size: 1.2rem;
+  }
+
   .faqs__container {
-    top: 65vh;
-    padding: 1rem 1.8rem;
+    padding: 2rem 1.5rem;
     width: 95vw;
   }
-
-  .faqs__question {
-    font-size: 1.4rem;
+  .deal-break{
+    display: block;
   }
-
-  .faqs__answer {
-    font-size: 1rem;
+  .bank__subtitle {
+    font-size: 1.8rem;
   }
-
-  .faq__icon {
-    font-size: 2.4rem;
+  .ari{
+    font-size: 3.5rem;
   }
 }
 
@@ -1021,11 +1021,11 @@
   }
 
   .schedule__text {
-    font-size: 1.4rem;
+    font-size: 1.6rem;
   }
 
   .schedule__button {
-    font-size: 1.6rem;
+    font-size: 1.8rem;
     padding: .5rem 1.2rem;
   }
 
@@ -1037,24 +1037,35 @@
     height: 380px;
   }
 
+  .layout__married {
+    padding: 7rem 1rem;
+  }
+
+  .married__description {
+    font-size: 1.1rem;
+  }
+
   .bank__subtitle {
-    font-size: 1.4rem;
+    font-size: 1.6rem;
   }
 
   .footer-img2 {
     width: 120px;
   }
-      .faqs__question {
-        font-size: 1.3rem;
+.copy-icon {
+    width: 10px;
+    height: 15px;
+    right: 25%;
+  }
+  .bank__title {
+    font-size: 3.7rem;
+  }
+  .faqs__question {
+        font-size: 1.8rem;
     }
-        .faqs__container {
-        top: 65vh;
-        padding: 1rem 1.5rem;
-        width: 95vw;
-    }
-    .faq__icon{
-      font-size: 1.8rem;
-    }
+.ari{
+    font-size: 3.2rem;
+  }
 }
 
 /*NAVEGACION RESPONSIVE*/

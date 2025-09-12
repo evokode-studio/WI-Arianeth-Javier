@@ -964,8 +964,7 @@ body {
 .married__description,
 .subtitle__subtext {
     font-size: 3.5rem;
-    width: 110rem;
-    line-height: 1.5;
+    line-height: 1.2;
     letter-spacing: 5px;
     margin: 10rem 0rem;
     text-align: center;
@@ -1314,13 +1313,18 @@ body {
 .faqs__question {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
     cursor: pointer;
     color: var(--color-subtitle);
     font-size: 3.5rem;
     font-style: italic;
     font-weight: 100;
     letter-spacing: 2px;
+    gap: 1rem;
+}
+.faqs__question span:first-child {
+  flex: 1; /* 🔹 Ocupa todo el espacio disponible */
+  text-align: left; /* 🔹 Asegura alineación a la izquierda */
 }
 .faqs__container > .faqs__item:last-child {
   border-bottom: none;
@@ -1351,6 +1355,7 @@ body {
 
 .faqs__item.open .faqs__answer {
     opacity: 1;
+    max-height: 1000px;
 }
 
 .faqs__a {
@@ -1379,7 +1384,13 @@ body {
         transform: translateY(0);
     }
 }
-
+.faqs__break{
+    display: inline;
+}
+.short-break {
+  display: block;
+  height: 0.2em; /* 🔹 controlas la altura del salto */
+}
 /*FOOTER*/
 .layout__footer {
     color: var(--color-subtitle);
@@ -1408,4 +1419,7 @@ body {
     right: 2%;
     transform: rotate(17deg);
     z-index: 0;
+}
+.ari{
+    z-index: 10;
 }
