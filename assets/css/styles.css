@@ -1,7 +1,8 @@
 /*VARIABLES*/
 :root {
     --mx-width: 1320px;
-    --color-primary: #373214;
+    --color-primary: #71836b;
+    --color-primary-dark: #373214;
     --color-primary-light: #37321477;
     --color-secondary: #d2cdc7;
     --color-title: #191716;
@@ -220,7 +221,7 @@ body {
 
 .nav__title,
 .nav__title-contact {
-    font-size: 2rem;
+    font-size: 2.5rem;
 }
 
 /* Estilo base del enlace de contacto */
@@ -440,33 +441,40 @@ body {
 }
 
 .logo__vyl {
-  position: fixed;
-  bottom: 1rem;
-  left: 1rem;
-  z-index: 10000;
+    position: fixed;
+    bottom: 1rem;
+    left: 1rem;
+    z-index: 10000;
 
-  display: flex;        /* activa flexbox */
-  align-items: center;  /* centra verticalmente texto e imagen */
-  gap: 0.5rem;          /* espacio entre texto e imagen */
-  cursor: pointer;
-  user-select: none;
+    display: flex;
+    /* activa flexbox */
+    align-items: center;
+    /* centra verticalmente texto e imagen */
+    gap: 0.5rem;
+    /* espacio entre texto e imagen */
+    cursor: pointer;
+    user-select: none;
 }
 
 .vyl__text {
-  margin: 0;            /* quita el margen por defecto de <p> */
-  font-size: 12px;
-  color:var(--color-secondary);          /* o el color que necesites */
-  font-weight: 100;
+    margin: 0;
+    /* quita el margen por defecto de <p> */
+    font-size: 12px;
+    color: var(--color-secondary);
+    /* o el color que necesites */
+    font-weight: 100;
 }
-.vyl__img{
+
+.vyl__img {
     width: 70px;
     height: auto;
     filter: invert(1);
 }
+
 .vyl__text,
 .vyl__img {
-  display: inline-block;
-  vertical-align: middle;
+    display: inline-block;
+    vertical-align: middle;
 }
 
 
@@ -625,38 +633,6 @@ body {
 }
 
 
-.home__button {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    font-family: 'HelveticaNeue', sans-serif;
-    font-size: 2.5rem;
-    font-weight: 500;
-    font-style: italic;
-    letter-spacing: 3px;
-    transform: translate(-50%, -50%);
-    display: flex;
-    /* activa flexbox */
-    justify-content: center;
-    /* centra horizontalmente */
-    align-items: center;
-    /* centra verticalmente */
-    padding: 1rem 2rem;
-    box-shadow: 0px 2px 10px 0 rgba(0, 0, 0, 0.5);
-    color: var(--color-secondary);
-    backdrop-filter: blur(6px);
-    border-radius: 25px;
-    cursor: pointer;
-    text-decoration: none;
-    transition: all 300ms ease;
-    white-space: nowrap;
-}
-
-.home__button:hover {
-    background-color: var(--color-secondary);
-    color: var(--color-primary);
-}
-
 .home__display {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -757,9 +733,9 @@ body {
 }
 
 .letter {
-    width: 500px;
+    width: 800px;
     /* ajusta al tamaño de tu tarjeta */
-    height: 400px;
+    height: 600px;
     position: relative;
 }
 
@@ -798,6 +774,7 @@ body {
     align-items: center;
     overflow: hidden;
     margin-top: 40rem;
+    margin-bottom: 3rem;
     gap: 2rem;
     /* espacio entre imágenes y texto */
 }
@@ -884,9 +861,9 @@ body {
 .layout__countdown {
     width: 100%;
     background-color: var(--color-secondary);
-    color: var(--color-primary);
-    padding: 3rem;
-    font-family: AHelvetica, sans-serif;
+    color: var(--color-title);
+    padding: 15rem 10rem;
+    font-family: 'HelveticaNeue', Helvetica, sans-serif;
     font-weight: 100;
 }
 
@@ -961,6 +938,19 @@ body {
     }
 }
 
+.married__display {
+    display: flex;
+    flex-direction: row;
+}
+
+.married__item1 {
+    flex-basis: 30%;
+}
+
+.married__item2 {
+    flex-basis: 70%;
+}
+
 .married__title {
     display: flex;
     flex-direction: column;
@@ -975,33 +965,27 @@ body {
     /* espacio entre el texto y la imagen */
     margin-bottom: 10rem;
 }
+.married__title-align{
+text-align: left;
+}
 
 .married__text,
 .subtitle__text {
     font-size: 10rem;
     line-height: 0.9;
-    letter-spacing: 4px;
+    letter-spacing: 10px;
     margin-top: 10rem;
-}
-
-.married__detail {
-    width: 15rem;
-    height: auto;
-    display: block;
-    /* necesario si es inline por defecto */
-    margin: 0 auto;
-    /* centra horizontalmente */
-
 }
 
 .married__description,
 .subtitle__subtext {
     font-size: 3.5rem;
-    line-height: 1.2;
+    line-height: 1.5;
     letter-spacing: 5px;
     margin: 10rem 0rem;
-    text-align: center;
+    text-align: left;
 }
+
 
 .subtitle__subcontainer {
     display: flex;
@@ -1011,17 +995,6 @@ body {
     /* centra horizontalmente */
     text-align: center;
     /* centra el texto dentro del bloque */
-}
-
-.married__earings {
-    position: absolute;
-    width: 12rem;
-    height: auto;
-    border-radius: 15px;
-    bottom: 10%;
-    left: 10%;
-    transform: rotate(-10deg);
-    box-shadow: 0px 2px 10px 0 rgba(0, 0, 0, 0.3);
 }
 
 /* Estado inicial: invisible y un poquito desplazado hacia abajo */
@@ -1111,10 +1084,11 @@ body {
     transform: scale(1.05);
 }
 
-.schedule__item.visible{
+.schedule__item.visible {
     opacity: 1;
     transform: translateY(0);
 }
+
 /* wrapper de imagen — reserva espacio idéntico para ambas imágenes */
 .schedule__img-wrap {
     width: 100%;
@@ -1160,6 +1134,8 @@ body {
 /* tipografías y bloques textual: ya los tenías, solo aseguramos min-height si quieres */
 .schedule__subtitle {
     font-size: 4rem;
+    font-style: italic;
+    letter-spacing: 4px;
     line-height: 1;
     min-height: calc(2 * 2.2rem);
     /* reserva espacio si una tiene 2 líneas; ajusta si necesario */
@@ -1167,13 +1143,13 @@ body {
     align-items: center;
     justify-content: center;
     padding: 0 1rem;
-    color: var(--color-primary);
+    color: var(--color-title);
 }
 
 .schedule__text {
     font-size: 2.5rem;
     line-height: 1.15;
-    color: var(--color-primary);
+    color: var(--color-title);
     /* permite que el bloque de texto sea flexible y empuje el botón al final */
     margin: 0;
     padding: 0 1rem;
@@ -1201,6 +1177,52 @@ body {
     border: 1px solid var(--color-detail);
     color: var(--color-detail);
 }
+
+/*HOTEL*/
+.layout__hotel {
+    display: flex;
+    flex-direction: row;
+    padding: 15rem 20rem;
+    gap: 4rem;
+}
+
+.hotel__info {
+    flex: 0 0 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.hotel__title,
+.hotel__text {
+    text-align: justify;
+    text-align-last: right;
+}
+
+.hotel__title {
+    font-size: 7rem;
+    line-height: 1.3;
+    margin-bottom: 2rem;
+}
+
+.hotel__text {
+    font-size: 4rem;
+    line-height: 1.2;
+    margin: 0;
+    margin-bottom: 2rem;
+}
+.hotel__bold{
+    color: var(--color-subtitle);
+}
+.hotel__img {
+    flex: 0 0 calc(60% - 4rem);
+}
+
+.hotel__image {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
 /*BANK*/
 .span__italic {
     font-style: italic;
@@ -1221,23 +1243,28 @@ body {
     opacity: 1;
     transform: translateY(0);
 }
+
 .fade-in-opacity {
-  opacity: 0;
-  transition: opacity 0.4s ease-out;
-  will-change: opacity;
+    opacity: 0;
+    transition: opacity 0.4s ease-out;
+    will-change: opacity;
 }
 
 .fade-in-opacity.visible {
-  opacity: 1;
+    opacity: 1;
 }
-.bank__info{
+
+.bank__info {
     color: var(--color-subtitle);
     text-decoration: underline;
     font-style: italic;
 }
-.bank__title{
+
+.bank__title {
     margin-top: 20rem;
+    font-size: 15rem;
 }
+
 .bank__subtitle {
     font-size: 7rem;
     line-height: 1.2;
@@ -1276,30 +1303,33 @@ body {
     pointer-events: none;
     transition: transform 0.2s ease;
 }
+
 .copy-message {
-  position: absolute;
-  bottom: 20%;
-  left: 50%;
-  transform: translateX(-50%);
-  background: rgba(0, 0, 0, 0.8);
-  color: #fff;
-  font-size: 1.4rem;
-  padding: 6px 12px;
-  border-radius: 8px;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.3s ease;
+    position: absolute;
+    bottom: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    font-size: 1.4rem;
+    padding: 6px 12px;
+    border-radius: 8px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
 }
+
 .copy-message.show {
-  opacity: 1;
+    opacity: 1;
 }
+
 .copy-icon:active {
     transform: scale(1.2);
 }
 
 /*FAQs*/
 .layout__faqs {
-    background-image: url(../img/AJ/pexels-bg.jpg);
+    background-image: url(../img/AJ/faqs-bg.jpg);
     text-align: center;
     padding: 4rem 2rem;
     position: relative;
@@ -1308,17 +1338,17 @@ body {
     /* 🔹 Ajusta la altura automáticamente */
     background-position: center top;
     width: 100%;
-    height: 250vh;
+    height: 280vh;
     min-height: auto;
-    max-height: 2000px;
+    max-height: 3000px;
 
 }
 
 .faqs__img {
     position: absolute;
     left: 30vw;
-    top: 90vh;
-    width: 50vw;
+    top: 115vh;
+    width: 40vw;
     height: auto;
     transform: translate(-50%, -50%);
     z-index: 1;
@@ -1338,7 +1368,7 @@ body {
 }
 
 .faqs__item {
-    border-bottom: 1px solid var(--color-detail);
+    border-bottom: 1px solid var(--color-secondary);
     padding: 2rem 0rem;
 
 }
@@ -1349,19 +1379,24 @@ body {
     align-items: flex-start;
     cursor: pointer;
     color: var(--color-subtitle);
-    font-size: 3.5rem;
+    font-size: 5rem;
     font-style: italic;
     font-weight: 100;
     letter-spacing: 2px;
     gap: 1rem;
 }
+
 .faqs__question span:first-child {
-  flex: 1; /* 🔹 Ocupa todo el espacio disponible */
-  text-align: left; /* 🔹 Asegura alineación a la izquierda */
+    flex: 1;
+    /* 🔹 Ocupa todo el espacio disponible */
+    text-align: left;
+    /* 🔹 Asegura alineación a la izquierda */
 }
-.faqs__container > .faqs__item:last-child {
-  border-bottom: none;
+
+.faqs__container>.faqs__item:last-child {
+    border-bottom: none;
 }
+
 .faq__icon {
     border: none;
     background-color: transparent;
@@ -1417,13 +1452,17 @@ body {
         transform: translateY(0);
     }
 }
-.faqs__break{
+
+.faqs__break {
     display: inline;
 }
+
 .short-break {
-  display: block;
-  height: 0.2em; /* 🔹 controlas la altura del salto */
+    display: block;
+    height: 0.2em;
+    /* 🔹 controlas la altura del salto */
 }
+
 /*FOOTER*/
 .layout__footer {
     color: var(--color-subtitle);
@@ -1432,8 +1471,8 @@ body {
 .footer__div {
     position: relative;
     background-color: var(--color-subtitle);
-    color: var(--color-primary);
-    padding-bottom: 15rem;
+    color: var(--color-title);
+    padding: 5rem 0rem 20rem 0rem ;
     margin-bottom: 0rem;
     overflow: hidden;
 }
@@ -1453,6 +1492,7 @@ body {
     transform: rotate(17deg);
     z-index: 0;
 }
-.ari{
+
+.ari {
     z-index: 10;
 }

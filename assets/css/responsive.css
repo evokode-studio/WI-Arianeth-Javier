@@ -1,7 +1,8 @@
 /*VARIABLES*/
 :root {
   --mx-width: 1320px;
-  --color-primary: #373214;
+  --color-primary: #71836b;
+  --color-primary-dark: #373214;
   --color-primary-light: #66645a;
   --color-secondary: #d2cdc7;
   --color-title: #191716;
@@ -29,10 +30,24 @@
   }
 }
 
-@media (max-width:1800px) {
+@media (max-width:1700px) {
   .faqs__container {
     padding: 6rem;
   }
+
+  .layout__hotel {
+    padding: 15rem 10rem;
+  }
+
+  .hotel__title {
+    font-size: 7rem;
+  }
+
+  .hotel__text {
+    font-size: 4rem;
+  }
+
+
 }
 
 @media (max-width:1600px) {
@@ -56,10 +71,22 @@
     letter-spacing: 2px;
   }
 
+  .letter {
+    height: 700px;
+  }
+
   .married__calendar {
     width: 150px;
     /* ajusta al tamaño de tu círculo */
     height: 150px;
+  }
+
+  .married__description {
+    margin: 7rem 0rem;
+  }
+
+  .footer__subtitle {
+    font-size: 6rem;
   }
 
   .schedule__img1 {
@@ -69,15 +96,25 @@
   .schedule__img2 {
     height: 470px;
   }
+  .layout__hotel {
+    padding: 15rem 20rem;
+  }
 
+  .hotel__title {
+    font-size: 5rem;
+  }
+
+  .hotel__text {
+    font-size: 3rem;
+  }
   .faqs__img {
     left: 29vw;
-    top: 80vh;
-    width: 40vw;
+    top: 100vh;
+    width: 35vw;
   }
 
   .layout__faqs {
-    height: 200vh;
+    height: 230vh;
   }
 
   .footer__div {
@@ -91,7 +128,7 @@
   .faqs__container {
     padding: 10rem;
     left: 60vw;
-    top: 130vh;
+    top: 140vh;
   }
 
   .faqs__break {
@@ -113,15 +150,53 @@
     width: 20px;
     height: 30px;
   }
+
+  .married__text,
+  .subtitle__text {
+    font-size: 10rem;
+    line-height: 0.9;
+    letter-spacing: 8px;
+    margin-top: 10rem;
+  }
+
+  .married__description {
+    font-size: 3rem;
+  }
+  .faqs__question {
+    font-size: 3.5rem;
+  }
+  .footer__subtitle {
+    font-size: 5.5rem;
+  }
 }
 
 @media(max-width: 1400px) {
   .bank__subtitle {
     font-size: 6rem;
   }
+  .layout__hotel {
+    padding: 15rem 10rem;
+  }
+
+  .hotel__title {
+    font-size: 5rem;
+  }
+
+  .hotel__text {
+    font-size: 3rem;
+  }
+  .footer__subtitle {
+    font-size: 5rem;
+  }
 }
 
 @media(max-width: 1300px) {
+
+  .nav__title,
+  .nav__title-contact {
+    font-size: 2.1rem;
+  }
+
   .home__end-phrase {
     font-size: 8rem;
   }
@@ -146,16 +221,24 @@
 
   .married__text,
   .subtitle__text {
-    font-size: 7rem;
+    font-size: 8.5rem;
     line-height: 0.9;
-    letter-spacing: 4px;
+    letter-spacing: 8px;
     margin-top: 7rem;
   }
 
-  .married__detail {
-    width: 9rem;
-    height: auto;
 
+  .layout__countdown {
+    padding: 15rem 10rem;
+  }
+
+  .countdown__number {
+    font-size: 15rem;
+  }
+
+  .countdown__type {
+    font-size: 2rem;
+    letter-spacing: 4px;
   }
 
   .married__description,
@@ -196,14 +279,14 @@
 
   .faqs__img {
     left: 29vw;
-    top: 65vh;
-    width: 35vw;
+    top: 85vh;
+    width: 30vw;
   }
 
   .faqs__container {
     padding: 10rem;
     left: 60vw;
-    top: 100vh;
+    top: 110vh;
   }
 
   .faqs__question {
@@ -216,7 +299,7 @@
   }
 
   .layout__faqs {
-    height: 190vh;
+    height: 220vh;
   }
 
   .faq__icon {
@@ -241,6 +324,10 @@
 
   .footer-img2 {
     width: 320px;
+  }
+
+  .footer__subtitle {
+    letter-spacing: 1px;
   }
 }
 
@@ -270,6 +357,10 @@
     width: 400px;
   }
 
+  .married__description {
+    font-size: 2.1rem;
+  }
+
   .copy-icon {
     width: 15px;
     height: 22px;
@@ -277,6 +368,17 @@
 
   .bank__subtitle {
     font-size: 5.5rem;
+  }
+    .layout__hotel {
+    padding: 15rem 20rem;
+  }
+
+  .hotel__title {
+    font-size: 4rem;
+  }
+
+  .hotel__text {
+    font-size: 2rem;
   }
 }
 
@@ -310,6 +412,31 @@
     width: 350px;
   }
 
+  .married__text,
+  .subtitle__text {
+    font-size: 7rem;
+    line-height: 0.9;
+    letter-spacing: 8px;
+    margin-top: 7rem;
+  }
+
+  .schedule__subtitle {
+    letter-spacing: 2px;
+  }
+
+  .layout__countdown {
+    padding: 15rem 10rem;
+  }
+
+  .countdown__number {
+    font-size: 12rem;
+  }
+
+  .countdown__type {
+    font-size: 2rem;
+    letter-spacing: 4px;
+  }
+
   .logo__aj__img {
     width: 60px;
     height: auto;
@@ -331,7 +458,17 @@
     font-size: 3rem;
     margin-top: 3rem;
   }
+    .layout__hotel {
+    padding: 15rem 10rem;
+  }
 
+  .hotel__title {
+    font-size: 4rem;
+  }
+
+  .hotel__text {
+    font-size: 2rem;
+  }
   .footer-img2 {
     width: 280px;
   }
@@ -339,9 +476,14 @@
   .faqs__container {
     padding: 6rem;
   }
-      .copy-icon {
-        right: 31%;
-    }
+
+  .copy-icon {
+    right: 31%;
+  }
+
+  .footer__subtitle {
+    letter-spacing: 1px;
+  }
 }
 
 @media(max-width: 1000px) {
@@ -381,10 +523,6 @@
     font-size: 2.5rem;
   }
 
-  .home__button {
-    font-size: 1.8rem;
-  }
-
   .home__display {
     font-size: 3rem;
   }
@@ -411,13 +549,30 @@
     width: 300px;
   }
 
-  .countdown__number {
-    font-size: 15rem;
+  .married__display {
+    flex-direction: column;
+
   }
 
-  .married__title {
-    margin-bottom: 0rem;
+  .married__item1 {
+    flex-basis: 100%;
+    display: flex;
+    justify-content: center;
+    /* centra horizontal */
+    align-items: center;
   }
+
+  .married__item2 {
+    flex-basis: 100%;
+  }
+
+  .married__img {
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
 
   .married__calendar {
     top: -50px;
@@ -425,26 +580,29 @@
     height: 110px;
   }
 
-  .married__text,
-  .subtitle__text {
-    font-size: 5.5rem;
-    letter-spacing: 2px;
-    margin-top: 5rem;
-    margin-bottom: 2rem;
+  .married__title-align {
+    display: flex;
+    flex-direction: column;
+    /* apilar texto y detalle verticalmente */
+    align-items: center;
+    /* centrar horizontalmente */
+    justify-content: center;
+    /* opcional, si quieres centrar vertical dentro del contenedor */
+    text-align: center;
+    /* centrar texto */
+    gap: 0.5rem;
+    /* espacio entre el texto y la imagen */
   }
 
-  .married__detail {
-    width: 7rem;
+  .married__text {
+    margin-bottom: 5rem;
   }
 
-  .married__description,
-  .subtitle__subtext {
-    font-size: 1.5rem;
-    margin: 5rem 0rem;
-  }
+  .married__description {
+    font-size: 2.5rem;
+    margin: 0rem 0rem 5rem 0rem;
+    text-align: center;
 
-  .married__earings {
-    width: 10rem;
   }
 
   .sobre-fixed-img {
@@ -485,13 +643,13 @@
 
   .faqs__img {
     left: 50vw;
-    top: 60vh;
-    width: 40vw;
+    top: 80vh;
+    width: 35vw;
   }
 
   .faqs__container {
     left: 50vw;
-    top: 90vh;
+    top: 100vh;
     padding: 2rem 5rem;
     width: 85vw;
   }
@@ -514,16 +672,21 @@
     font-size: 2.5rem;
   }
 
+  .layout__schedule {
+    padding: 2rem 2rem;
+  }
+
+  .layout__countdown {
+    padding: 15rem 10rem;
+  }
+
   .countdown__number {
-    font-size: 12rem;
+    font-size: 10rem;
   }
 
   .countdown__type {
     font-size: 1.8rem;
-  }
-
-  .layout__schedule {
-    padding: 2rem 2rem;
+    letter-spacing: 2px;
   }
 
   .schedule__display {
@@ -554,7 +717,18 @@
     font-size: 2.2rem;
     padding: .8rem 1.6rem;
   }
+ .layout__hotel {
+    padding: 10rem 5rem;
+  }
 
+  .hotel__title {
+    font-size: 3.8rem;
+  }
+
+  .hotel__text {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
   .footer-img1 {
     width: 7rem;
     height: auto;
@@ -563,9 +737,6 @@
 }
 
 @media(max-width: 800px) {
-  .home__button {
-    font-size: 1.3rem;
-  }
 
   .home__display {
     font-size: 2.2rem;
@@ -575,6 +746,10 @@
   .home__end-phrase {
     font-size: 5rem;
     margin: 8rem 0rem;
+  }
+
+  .letter {
+    width: 650px;
   }
 
   .home__detail-text {
@@ -590,18 +765,28 @@
     width: 250px;
   }
 
+  .layout__countdown {
+    padding: 10rem 8rem;
+  }
+
   .countdown__number {
-    font-size: 10rem;
+    font-size: 8rem;
   }
 
   .countdown__type {
-    font-size: 1.5rem;
+    font-size: 1.6rem;
+    letter-spacing: 1px;
   }
 
   .married__calendar {
     top: -40px;
     width: 90px;
     height: 90px;
+  }
+
+  .married__description {
+    font-size: 2.6rem;
+    letter-spacing: 2px;
   }
 
   .schedule__item {
@@ -628,9 +813,27 @@
     right: 27%;
   }
 
+  .layout__hotel {
+    display: flex;
+    flex-direction: column;
+    padding: 15rem 15rem;
+}
+
+.hotel__title {
+    font-size: 5rem;
+    line-height: 1.3;
+    margin-bottom: 4rem;
+}
+
+.hotel__text {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin: 0;
+    margin-bottom: 3rem;
+}
   .faqs__img {
-    top: 50vh;
-    width: 50vw;
+    top: 70vh;
+    width: 40vw;
   }
 
   .faqs__answer {
@@ -638,7 +841,7 @@
   }
 
   .faqs__container {
-    top: 85vh;
+    top: 95vh;
   }
 
   .faqs__question {
@@ -692,34 +895,19 @@
     /* al bajar de 700px hacen salto de línea */
   }
 
-  .countdown__number {
-    font-size: 9rem;
-  }
-
-  .countdown__type {
-    font-size: 1.5rem;
+  .letter {
+    width: 600px;
   }
 
   .married__text,
   .subtitle__text {
     font-size: 4rem;
-    margin-top: 3rem;
+    margin-top: 5rem;
+    letter-spacing: 4px;
   }
 
-  .married__detail {
-    width: 5rem;
-  }
-
-  .married__description,
-  .subtitle__subtext {
-    font-size: 1.5rem;
-    letter-spacing: 1px;
-    margin: 5rem 0rem;
-  }
-
-  .married__earings {
-    width: 9rem;
-    border-radius: 7px;
+  .married__description {
+    font-size: 2.2rem;
   }
 
   .schedule__item {
@@ -733,13 +921,30 @@
   .bank__subtitle {
     font-size: 2.5rem;
   }
+  .layout__hotel {
+    display: flex;
+    flex-direction: column;
+    padding: 15rem 5rem;
+}
 
+.hotel__title {
+    font-size: 5rem;
+    line-height: 1.3;
+    margin-bottom: 4rem;
+}
+
+.hotel__text {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin: 0;
+    margin-bottom: 3rem;
+}
   .faqs__img {
-    top: 40vh;
+    top: 60vh;
   }
 
   .layout__faqs {
-    height: 150vh;
+    height: 180vh;
   }
 
   .faqs__answer {
@@ -755,12 +960,12 @@
   }
 
   .faqs__container {
-    top: 75vh;
+    top: 85vh;
   }
 
   .bank__subtitle {
     margin-bottom: 1.5rem;
-    margin-top: 2rem;
+    margin-top: 6rem;
   }
 
   .bank__text {
@@ -781,9 +986,7 @@
 }
 
 @media(max-width: 680px) {
-  .home__button {
-    font-size: 1.1rem;
-  }
+
 
   .home__display {
     font-size: 2rem;
@@ -794,30 +997,37 @@
     margin: 8rem 0rem;
   }
 
-  .married__detail {
-    width: 4rem;
-  }
-
-
-  .married__earings {
-    width: 8rem;
-    border-radius: 7px;
-  }
-
   .faqs__container {
     padding: 2rem 2rem;
     width: 90vw;
   }
+
+  .footer__subtitle {
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+  }
 }
 
 @media(max-width: 620px) {
-  .home__button {
-    font-size: 1rem;
-  }
+
 
   .home__display {
     font-size: 1.8rem;
   }
+
+  .layout__countdown {
+    padding: 8rem 5rem;
+  }
+
+  .countdown__number {
+    font-size: 8rem;
+  }
+
+  .countdown__type {
+    font-size: 1.4rem;
+    letter-spacing: 0px;
+  }
+
 }
 
 @media(max-width: 600px) {
@@ -837,11 +1047,6 @@
     font-size: 2rem;
   }
 
-  .home__button {
-    font-size: 0.9rem;
-    padding: 0.5rem 1rem;
-  }
-
   .home__end-phrase {
     font-size: 4rem;
   }
@@ -859,10 +1064,14 @@
     width: 180px;
   }
 
+  .married__description {
+    font-size: 1.7rem;
+  }
+
   .letter {
-    width: 300px;
+    width: 450px;
     /* ajusta al tamaño de tu tarjeta */
-    height: 200px;
+    height: 400px;
   }
 
   .logo__aj__img {
@@ -878,14 +1087,16 @@
     width: 13px;
     right: 25%;
   }
-.vyl__text {       
-  font-size: 10px;
-}
-.vyl__img{
+
+  .vyl__text {
+    font-size: 10px;
+  }
+
+  .vyl__img {
     width: 55px;
     height: auto;
     filter: invert(1);
-}
+  }
 }
 
 @media(max-width: 550px) {
@@ -924,13 +1135,17 @@
     height: 25px;
   }
 
+  .layout__countdown {
+    padding: 7rem 5rem;
+  }
+
   .countdown__number {
-    font-size: 6rem;
+    font-size: 6.5rem;
   }
 
   .countdown__type {
-    font-size: 1.5rem;
-    letter-spacing: 2px;
+    font-size: 1.2rem;
+    letter-spacing: 0px;
   }
 
   .married__calendar {
@@ -948,7 +1163,7 @@
   }
 
   .layout__faqs {
-    height: 140vh;
+    height: 170vh;
   }
 
   .faqs__answer {
@@ -970,16 +1185,16 @@
 }
 
 @media(max-width: 500px) {
+  .letter {
+    width: 370px;
+    /* ajusta al tamaño de tu tarjeta */
+    height: 300px;
+  }
 
   .married__description,
   .subtitle__subtext {
     font-size: 1.4rem;
-    margin: 3rem 0rem;
-  }
-
-  .married__earings {
-    width: 6rem;
-    border-radius: 7px;
+    margin: 0rem;
   }
 
   .bank__subtitle {
@@ -992,9 +1207,24 @@
   }
 
   .faqs__img {
-    width: 55vw;
+    width: 50vw;
   }
+  .layout__hotel {
+    padding: 10rem 10rem;
+}
 
+.hotel__title {
+    font-size: 4rem;
+    line-height: 1.3;
+    margin-bottom: 4rem;
+}
+
+.hotel__text {
+    font-size: 1.8rem;
+    line-height: 1.2;
+    margin: 0;
+    margin-bottom: 3rem;
+}
 }
 
 @media(max-width: 450px) {
@@ -1006,26 +1236,45 @@
     padding: 2rem 1.5rem;
     width: 95vw;
   }
-  .deal-break{
-    display: block;
-  }
-  .bank__subtitle {
-    font-size: 1.8rem;
-  }
-  .ari{
-    font-size: 3.5rem;
-  }
-}
 
-@media(max-width: 400px) {
+  .layout__countdown {
+    padding: 6rem 3rem;
+  }
+
   .countdown__number {
-    font-size: 4.5rem;
+    font-size: 5.5rem;
   }
 
   .countdown__type {
-    font-size: 1.2rem;
-    letter-spacing: 1px;
+    font-size: 1rem;
+    letter-spacing: 0px;
   }
+
+  .deal-break {
+    display: block;
+  }
+
+  .bank__subtitle {
+    font-size: 1.8rem;
+  }
+
+  .ari {
+    font-size: 3.5rem;
+  }
+    .layout__hotel {
+    padding: 10rem 5rem;
+}
+
+}
+
+@media(max-width: 400px) {
+  .letter {
+    width: 340px;
+    /* ajusta al tamaño de tu tarjeta */
+    height: 300px;
+  }
+
+
 
   .schedule__text {
     font-size: 1.6rem;
@@ -1052,6 +1301,13 @@
     font-size: 1.1rem;
   }
 
+  .married__text,
+  .subtitle__text {
+    letter-spacing: 1px;
+  }
+    .layout__hotel {
+    padding: 10rem 2rem;
+}
   .bank__subtitle {
     font-size: 1.6rem;
   }
@@ -1059,18 +1315,22 @@
   .footer-img2 {
     width: 120px;
   }
-.copy-icon {
+
+  .copy-icon {
     width: 10px;
     height: 15px;
     right: 25%;
   }
+
   .bank__title {
     font-size: 3.7rem;
   }
+
   .faqs__question {
-        font-size: 1.8rem;
-    }
-.ari{
+    font-size: 1.8rem;
+  }
+
+  .ari {
     font-size: 3.2rem;
   }
 }
@@ -1093,7 +1353,7 @@
 }
 
 .mobile-btn__wrap:hover {
-  background-color: var(--color-primary-light);
+  background-color: var(--color-secondary);
 }
 
 .mobile-btn__wrap:hover .mobile-btn__line {
@@ -1104,7 +1364,7 @@
   margin-bottom: 0.4rem;
   border-radius: 1rem;
   transition: all 300ms ease-in-out;
-  background-color: var(--color-primary-light);
+  background-color: var(--color-secondary);
   height: 0.2rem;
   width: 2rem;
 
