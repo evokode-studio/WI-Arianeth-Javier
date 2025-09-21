@@ -109,7 +109,7 @@
   }
   .faqs__img {
     left: 29vw;
-    top: 100vh;
+    top: 120vh;
     width: 35vw;
   }
 
@@ -128,7 +128,7 @@
   .faqs__container {
     padding: 10rem;
     left: 60vw;
-    top: 140vh;
+    top: 160vh;
   }
 
   .faqs__break {
@@ -279,14 +279,14 @@
 
   .faqs__img {
     left: 29vw;
-    top: 85vh;
+    top: 95vh;
     width: 30vw;
   }
 
   .faqs__container {
     padding: 10rem;
     left: 60vw;
-    top: 110vh;
+    top: 120vh;
   }
 
   .faqs__question {
@@ -643,13 +643,13 @@
 
   .faqs__img {
     left: 50vw;
-    top: 80vh;
+    top: 90vh;
     width: 35vw;
   }
 
   .faqs__container {
     left: 50vw;
-    top: 100vh;
+    top: 120vh;
     padding: 2rem 5rem;
     width: 85vw;
   }
@@ -832,7 +832,7 @@
     margin-bottom: 3rem;
 }
   .faqs__img {
-    top: 70vh;
+    top: 80vh;
     width: 40vw;
   }
 
@@ -841,7 +841,7 @@
   }
 
   .faqs__container {
-    top: 95vh;
+    top: 115vh;
   }
 
   .faqs__question {
@@ -940,7 +940,7 @@
     margin-bottom: 3rem;
 }
   .faqs__img {
-    top: 60vh;
+    top: 70vh;
   }
 
   .layout__faqs {
@@ -960,7 +960,7 @@
   }
 
   .faqs__container {
-    top: 85vh;
+    top: 110vh;
   }
 
   .bank__subtitle {
